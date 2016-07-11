@@ -11,3 +11,24 @@ I would like to thank my family, especially my parents for their given support t
 Goal of this thesis is to see the application of the .NET – C# platform in development of Distributed Applications using Web Services. I have studied the problem of the airplane ticket reservation, where the clients (travel agencies) will make reservations of the tickets using the data stored in the database of the airport, from the distance by Web Services. I have developed an application which could be used in future as a model for developing a wider and more effective system which would meet the needs of a large number of travel agencies for airplane ticket reservations.
 
 #Përmbajtja
+
+1. Teoria
+1.1. Hyrje në sistemet e shpërndara
+1.2. Programimi i orientuar kah objektet dhe platforma .NET – C#
+1.3. Ueb Shërbimet
+2. Problemi
+2.1. Përkufizimi i problemit
+2.2. Zgjidhja e problemit
+3. Rezultatet
+3.1. Instalimi i aplikacionit të aeroportit
+3.2. Kyçja e përdoruesve të aeroportit në sistem
+3.3. Shtimi i një fluturimi
+3.4. Instalimi i aplikacionit të agjensioneve turistike
+3.5. Kyçja e përdoruesve të agjensioneve në sistem
+3.6. Rezervimi i një fluturimi
+4. Përfundimi
+4.1. Çfarë është arritur ?
+4.2. Një përmbledhje e zgjidhjes së problemit
+4.3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
+4.4. Çfarë mbetet për të ardhmen ?
+4.5. Çfarë kam mësuar nga ky punim ?
