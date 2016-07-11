@@ -13,22 +13,22 @@ Goal of this thesis is to see the application of the .NET – C# platform in dev
 #Përmbajtja
 
 1. Teoria
-  1.1. Hyrje në sistemet e shpërndara
-  1.2. Programimi i orientuar kah objektet dhe platforma .NET – C#
-  1.3. Ueb Shërbimet
+  1. Hyrje në sistemet e shpërndara
+  2. Programimi i orientuar kah objektet dhe platforma .NET – C#
+  3. Ueb Shërbimet
 2. Problemi
-2.1. Përkufizimi i problemit
-2.2. Zgjidhja e problemit
+  1. Përkufizimi i problemit
+  2. Zgjidhja e problemit
 3. Rezultatet
-3.1. Instalimi i aplikacionit të aeroportit
-3.2. Kyçja e përdoruesve të aeroportit në sistem
-3.3. Shtimi i një fluturimi
-3.4. Instalimi i aplikacionit të agjensioneve turistike
-3.5. Kyçja e përdoruesve të agjensioneve në sistem
-3.6. Rezervimi i një fluturimi
+  1. Instalimi i aplikacionit të aeroportit
+  2. Kyçja e përdoruesve të aeroportit në sistem
+  3. Shtimi i një fluturimi
+  4. Instalimi i aplikacionit të agjensioneve turistike
+  5. Kyçja e përdoruesve të agjensioneve në sistem
+  6. Rezervimi i një fluturimi
 4. Përfundimi
-4.1. Çfarë është arritur ?
-4.2. Një përmbledhje e zgjidhjes së problemit
-4.3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
-4.4. Çfarë mbetet për të ardhmen ?
-4.5. Çfarë kam mësuar nga ky punim ?
+  1. Çfarë është arritur ?
+  2. Një përmbledhje e zgjidhjes së problemit
+  3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
+  4. Çfarë mbetet për të ardhmen ?
+  5. Çfarë kam mësuar nga ky punim ?
