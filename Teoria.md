@@ -22,6 +22,7 @@ Një sistem i shpërndarë është i hapur nëse ai sistem ofron shërbime të c
 Në vazhdim do të flasim për modelin “Client-Server”6. Në modelin “Client-Server” proceset7 ndahen në dy grupe: serveri dhe klienti. Serveri është procesi i cili i realizon kërkesat e klientit. Komunikimi8 ndërmjet serverit në njërën anë dhe klientit në anën tjetër realizohet me anë të mesazheve.
 
 Në figurën e mëposhtme mund ta shohim komunikimin ndërmjet serverit dhe klientit:
+
 Figura 1.1: Modeli “Client-Server”
 
 Siç mund të shihet, në rastin kur klienti e kërkon një shërbim nga serveri, ai thjeshtë e
@@ -101,10 +102,10 @@ int shuma = objekti.TregojeShumen(3, 4);
 Console.WriteLine("Shuma është " + shuma);
 Console.ReadKey();
 ```
-
 Kodi 1.3: Ekspozimi i sjelljes së objektit
 
 Si rezultat në “Console”14 do të shohim:
+
 Figura 1.3: Rezultati në “Console”
 
 Meqë tani i kemi të qarta kuptimet: objekt, klasë dhe tip, në vazhdim do të flasim për dy kuptime të cilat e veçojnë OOP-në nga paradigmat e tjera. Këtu e kemi fjalën për trashëgiminë dhe polimorfizmin.
@@ -186,6 +187,7 @@ Në kuptimin më të thjeshtë, ASP.NET ueb shërbimet janë aplikacione që pë
 metoda 16 të cilat mund të invokohen nga distanca.
 
 ASP.NET ueb shërbimet funksionojnë si në figurën e mëposhtme:
+
 Figura 1.7: Funksionimi i ASP.NET ueb shërbimeve
 
 Siç shihet klienti ia dërgon një kërkesë serverit, e cila i dërgohet serverit me SOAP – në
@@ -201,15 +203,19 @@ shërbimin e cila e përmban një ueb metodë e cila kthen shumën e dy numrave 
 kur i jepen për llogaritje.
 
 Hapim “Visual Studio”17-n dhe krijojmë një aplikacion të llojit “Windows Forms Application”, e emërojmë për shembull “Klienti” si më poshtë:
+
 Figura 1.8: Krijimi i një aplikacioni të llojit “Windows Forms Application”
 
 Forma e vetme e aplikacionit të klientit do të duket kështu:
+
 Figura 1.9: Aplikacioni i klientit
 
 Më pas, krijojmë ASP.NET ueb shërbimin d.m.th. një “ASP.NET Web Service Application” si më poshtë:
+
 Figura 1.10: Krijimi i ASP.NET ueb shërbimit
 
 Në këtë rast e kemi një solucion18 me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
+
 Figura 1.11: Pjesët e solucionit në “Visual Studio”
 
 Fillojmë së pari ta programojmë ueb shërbimin:
@@ -225,18 +231,23 @@ public class Service1: System.Web.Services.WebService {
 Kodi 1.4: Ueb metoda që kthen shumën e dy numrave të plotë
 
 Le të shohim se si të invokohet ueb metoda e mësipërme:
+
 Figura 1.12: Lista e ueb metodave pas ekzekutimit
 
 Klikojmë mbi ueb metodën e mësipërme dhe kemi:
+
 Figura 1.13: Invokimi i metodës me parametrat përkatës
 
 Pas invokimit të metodës rezultati do të kthehet nga serveri me SOAP – në formatin XML:
+
 Figura 1.14: Rezultati nga serveri me SOAP – në formatin XML
 
 Tani le të shohim se si do të lidhet aplikacioni i klientit me ueb shërbimin. Së pari ia shtojmë aplikacionit të klientit referencën e ueb shërbimit:
+
 Figura 1.15: Shtimi i referencës së ueb shërbimit
 
 Dhe më pas e zgjedhim ueb shërbimin:
+
 Figura 1.16: Zgjedhja e ueb shërbimit
 
 Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”, me këtë rast e kemi krijuar një “Namespace”19 me emrin “ServiceReference1” ku ndodhet klasa me emrin “Service1SoapClient” e cila gjenerohet automatikisht nga “Visual Studio” me anë të së cilës i shfrytëzojmë ueb metodat e ueb shërbimit në fjalë.
@@ -254,6 +265,7 @@ private void btnShuma_Click(object sender, EventArgs e) {
 Kodi 1.5: Programimi i formës së aplikacionit të klientit
 
 Tani le ta ekzekutojmë aplikacionin e klientit dhe ta shohim rezultatin:
+
 Figura 1.17: Ekzekutimi i aplikacionit të klientit
 
 Në vazhdim do të shohim se si të zhvillohet një aplikacion i tërë duke i përdorur ueb shërbimet dhe në praktikë do ta shohim rëndësinë, efikasitetin, lehtësinë e zhvillimit të aplikacioneve të shpërndara me anë të ueb shërbimeve.
