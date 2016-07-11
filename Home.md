@@ -9,3 +9,5 @@ I would like to thank my family, especially my parents for their given support t
 
 #ABSTRACT
 Goal of this thesis is to see the application of the .NET – C# platform in development of Distributed Applications using Web Services. I have studied the problem of the airplane ticket reservation, where the clients (travel agencies) will make reservations of the tickets using the data stored in the database of the airport, from the distance by Web Services. I have developed an application which could be used in future as a model for developing a wider and more effective system which would meet the needs of a large number of travel agencies for airplane ticket reservations.
+
+#Përmbajtja
