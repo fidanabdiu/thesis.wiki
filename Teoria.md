@@ -37,9 +37,9 @@ kërkesa serverëve të tjerë ku ndodhen të dhënat. Për ta shmangur këtë p
 e studiuesve të sistemeve të shpërndara mendojnë se aplikacionet e shpërndara do të
 duhej të ndahen në shtresat e mëposhtme:
 
-*Shtresa e GUI9-së
-*Shtresa e përpunimit
-*Shtresa e të dhënave
+* Shtresa e GUI9-së
+* Shtresa e përpunimit
+* Shtresa e të dhënave
 
 Kuptimin e secilës prej shtresave do ta analizojmë gjerësisht në kapitullin e dytë të këtij
 punimi.
@@ -152,9 +152,9 @@ Figura 1.5: Hierarkia e tipeve në .NET
 
 Klasifikimi i tipeve në platformën .NET bëhet në tri lloje:
 
-*“Interfaces”
-*“Value Types”
-*Tipe të referencës
+* “Interfaces”
+* “Value Types”
+* Tipe të referencës
 
 Klasifikimi i mësipërm i tipeve në .NET njihet si “Common Type System” apo shkurt
 CTS. Secili prej tipeve të mësipërme i përmban nën-tipet e tij si më poshtë:
