@@ -13,9 +13,9 @@ Goal of this thesis is to see the application of the .NET – C# platform in dev
 #Përmbajtja
 
 1. Teoria
-..1.1. Hyrje në sistemet e shpërndara
-..1.2. Programimi i orientuar kah objektet dhe platforma .NET – C#
-..1.3. Ueb Shërbimet
+*1.1. Hyrje në sistemet e shpërndara
+*1.2. Programimi i orientuar kah objektet dhe platforma .NET – C#
+*1.3. Ueb Shërbimet
 2. Problemi
 2.1. Përkufizimi i problemit
 2.2. Zgjidhja e problemit
