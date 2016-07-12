@@ -25,7 +25,7 @@ Në figurën e mëposhtme mund ta shohim komunikimin ndërmjet serverit dhe klie
 
 <img src="images/1_1.png" width="400" height="300">
 
-Figura 1.1: Modeli “Client-Server”
+**Figura 1.1: Modeli “Client-Server”**
 
 Siç mund të shihet, në rastin kur klienti e kërkon një shërbim nga serveri, ai thjeshtë e
 “paketon” mesazhin ku përshkruhet shërbimi të cilin e kërkon së bashku me të dhënat
