@@ -260,7 +260,7 @@ Le të shohim se si të invokohet ueb metoda e mësipërme:
 
 Klikojmë mbi ueb metodën e mësipërme dhe kemi:
 
-<img src="images/1_13.png" width="400" height="300">
+<img src="images/1_13.png">
 
 **Figura 1.13: Invokimi i metodës me parametrat përkatës**
 
