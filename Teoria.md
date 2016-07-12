@@ -23,6 +23,7 @@ Në vazhdim do të flasim për modelin “Client-Server”6. Në modelin “Clie
 
 Në figurën e mëposhtme mund ta shohim komunikimin ndërmjet serverit dhe klientit:
 
+[[images/1_1.png]]
 Figura 1.1: Modeli “Client-Server”
 
 Siç mund të shihet, në rastin kur klienti e kërkon një shërbim nga serveri, ai thjeshtë e
@@ -56,6 +57,7 @@ Objekti është një entitet, është një emër, është gjithçka që mund ta 
 
 Sikurse jeta e përditshme që përbëhet prej objekteve ashtu përbëhet edhe softueri i orientuar kah objektet. Në një gjuhë programuese të orientuar kah objektet, çdo gjë është objekt, duke filluar prej tipeve12 më të thjeshta deri te ato më komplekset.[3]
 
+[[images/1_2.png]]
 Figura 1.2: Objekte nga jeta e përditshme[2]
 
 Sikurse në jetën e përditshme, ashtu edhe në OOP objektet klasifikohen sipas atributeve dhe sjelljeve të tyre të ngjashme. Edhe në botën e softuerit klasat bëjnë grupimin e objekteve sipas atributeve dhe sjelljeve të tyre të përbashkëta. Klasa i përkufizon të gjitha karakteristikat që janë të zakonshme për një objekt të një tipi. Pra klasa i përkufizon të gjitha atributet dhe sjelljet të cilat ekspozohen nga një objekt. Thënë shkurt objekti është një instancë klase.[3]
@@ -106,6 +108,7 @@ Kodi 1.3: Ekspozimi i sjelljes së objektit
 
 Si rezultat në “Console”14 do të shohim:
 
+[[images/1_3.png]]
 Figura 1.3: Rezultati në “Console”
 
 Meqë tani i kemi të qarta kuptimet: objekt, klasë dhe tip, në vazhdim do të flasim për dy kuptime të cilat e veçojnë OOP-në nga paradigmat e tjera. Këtu e kemi fjalën për trashëgiminë dhe polimorfizmin.
@@ -122,6 +125,7 @@ krye, të cilës i referohemi si klasë bazë dhe të tri klasat tjera si klasa 
 këtë rast, klasat e derivuara do t’i trashëgojnë të gjitha atributet dhe sjelljet e klasës bazë
 (deri sa ato nuk janë private15).[4] Shohim figurën:
 
+[[images/1_4.png]]
 Figura 1.4: Trashëgimia
 
 Trashëgimia mënjanon duplifikimin e kodit dhe mundëson ri-përdorimin e tij. Ne mund
@@ -149,6 +153,7 @@ numër i madh gjuhësh programuese siç janë: C#, Visual Basic, J#, C++, etj. N
 gjitha tipet janë të derivuara nga tipi “System.Object” e cila mund të shihet në figurën e
 mëposhtme:
 
+[[images/1_5.png]]
 Figura 1.5: Hierarkia e tipeve në .NET
 
 Klasifikimi i tipeve në platformën .NET bëhet në tri lloje:
@@ -160,6 +165,7 @@ Klasifikimi i tipeve në platformën .NET bëhet në tri lloje:
 Klasifikimi i mësipërm i tipeve në .NET njihet si “Common Type System” apo shkurt
 CTS. Secili prej tipeve të mësipërme i përmban nën-tipet e tij si më poshtë:
 
+[[images/1_6.png]]
 Figura 1.6: Klasifikimi i tipeve në .NET
 
 Në kapitullin e dytë do të shohim gjerësisht se si të përdoren disa prej tipeve të gatshme të .NET-it dhe se si të modelojmë tipe të tonat të cilat na duhen gjatë zhvillimit të softuerit.
@@ -188,6 +194,7 @@ metoda 16 të cilat mund të invokohen nga distanca.
 
 ASP.NET ueb shërbimet funksionojnë si në figurën e mëposhtme:
 
+[[images/1_7.png]]
 Figura 1.7: Funksionimi i ASP.NET ueb shërbimeve
 
 Siç shihet klienti ia dërgon një kërkesë serverit, e cila i dërgohet serverit me SOAP – në
@@ -204,18 +211,22 @@ kur i jepen për llogaritje.
 
 Hapim “Visual Studio”17-n dhe krijojmë një aplikacion të llojit “Windows Forms Application”, e emërojmë për shembull “Klienti” si më poshtë:
 
+[[images/1_8.png]]
 Figura 1.8: Krijimi i një aplikacioni të llojit “Windows Forms Application”
 
 Forma e vetme e aplikacionit të klientit do të duket kështu:
 
+[[images/1_9.png]]
 Figura 1.9: Aplikacioni i klientit
 
 Më pas, krijojmë ASP.NET ueb shërbimin d.m.th. një “ASP.NET Web Service Application” si më poshtë:
 
+[[images/1_10.png]]
 Figura 1.10: Krijimi i ASP.NET ueb shërbimit
 
 Në këtë rast e kemi një solucion18 me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
 
+[[images/1_11.png]]
 Figura 1.11: Pjesët e solucionit në “Visual Studio”
 
 Fillojmë së pari ta programojmë ueb shërbimin:
@@ -232,22 +243,27 @@ Kodi 1.4: Ueb metoda që kthen shumën e dy numrave të plotë
 
 Le të shohim se si të invokohet ueb metoda e mësipërme:
 
+[[images/1_12.png]]
 Figura 1.12: Lista e ueb metodave pas ekzekutimit
 
 Klikojmë mbi ueb metodën e mësipërme dhe kemi:
 
+[[images/1_13.png]]
 Figura 1.13: Invokimi i metodës me parametrat përkatës
 
 Pas invokimit të metodës rezultati do të kthehet nga serveri me SOAP – në formatin XML:
 
+[[images/1_14.png]]
 Figura 1.14: Rezultati nga serveri me SOAP – në formatin XML
 
 Tani le të shohim se si do të lidhet aplikacioni i klientit me ueb shërbimin. Së pari ia shtojmë aplikacionit të klientit referencën e ueb shërbimit:
 
+[[images/1_15.png]]
 Figura 1.15: Shtimi i referencës së ueb shërbimit
 
 Dhe më pas e zgjedhim ueb shërbimin:
 
+[[images/1_16.png]]
 Figura 1.16: Zgjedhja e ueb shërbimit
 
 Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”, me këtë rast e kemi krijuar një “Namespace”19 me emrin “ServiceReference1” ku ndodhet klasa me emrin “Service1SoapClient” e cila gjenerohet automatikisht nga “Visual Studio” me anë të së cilës i shfrytëzojmë ueb metodat e ueb shërbimit në fjalë.
@@ -266,6 +282,7 @@ Kodi 1.5: Programimi i formës së aplikacionit të klientit
 
 Tani le ta ekzekutojmë aplikacionin e klientit dhe ta shohim rezultatin:
 
+[[images/1_17.png]]
 Figura 1.17: Ekzekutimi i aplikacionit të klientit
 
 Në vazhdim do të shohim se si të zhvillohet një aplikacion i tërë duke i përdorur ueb shërbimet dhe në praktikë do ta shohim rëndësinë, efikasitetin, lehtësinë e zhvillimit të aplikacioneve të shpërndara me anë të ueb shërbimeve.
