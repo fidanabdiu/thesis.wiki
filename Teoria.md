@@ -60,7 +60,7 @@ Sikurse jeta e përditshme që përbëhet prej objekteve ashtu përbëhet edhe s
 
 <img src="images/1_2.png" width="400" height="300">
 
-Figura 1.2: Objekte nga jeta e përditshme[2]
+**Figura 1.2: Objekte nga jeta e përditshme[2]**
 
 Sikurse në jetën e përditshme, ashtu edhe në OOP objektet klasifikohen sipas atributeve dhe sjelljeve të tyre të ngjashme. Edhe në botën e softuerit klasat bëjnë grupimin e objekteve sipas atributeve dhe sjelljeve të tyre të përbashkëta. Klasa i përkufizon të gjitha karakteristikat që janë të zakonshme për një objekt të një tipi. Pra klasa i përkufizon të gjitha atributet dhe sjelljet të cilat ekspozohen nga një objekt. Thënë shkurt objekti është një instancë klase.[3]
 
@@ -85,7 +85,7 @@ public class Personi {
  }
 }
 ```
-Kodi 1.1: Modelimi i një objekti
+**Kodi 1.1: Modelimi i një objekti**
 
 Siç shihet, klasa e mësipërme modelon objektin e personit që ka si atribute emrin dhe mbiemrin dhe sjellja e tij është se “din” ta tregojë shumën e dy numrave të plotë kur i jepen për llogaritje. Në vazhdim do të shohim se si të instancohet klasa e mësipërme, pra se si të krijohet një “vend” në memorie për objektin në fjalë:
 
@@ -96,7 +96,7 @@ class Program {
  }
 }
 ```
-Kodi 1.2: Instancimi i klasës
+**Kodi 1.2: Instancimi i klasës**
 
 Në këtë rast e kemi krijuar një objekt të tipit “Personi”, emri dhe mbiemri i të cilit janë “Filan, Fisteku” përkatësisht, d.m.th. është krijuar një “vend” në memorie për objektin në fjalë, dhe përderisa programi është duke u ekzekutuar gjendja e objektit ruhet aty (d.m.th. emri dhe mbiemri në këtë rast). Të shohim se si i mbledhë dy numra ky objekt:
 
@@ -106,13 +106,13 @@ int shuma = objekti.TregojeShumen(3, 4);
 Console.WriteLine("Shuma është " + shuma);
 Console.ReadKey();
 ```
-Kodi 1.3: Ekspozimi i sjelljes së objektit
+**Kodi 1.3: Ekspozimi i sjelljes së objektit**
 
 Si rezultat në “Console”14 do të shohim:
 
 <img src="images/1_3.png" width="400" height="300">
 
-Figura 1.3: Rezultati në “Console”
+**Figura 1.3: Rezultati në “Console”**
 
 Meqë tani i kemi të qarta kuptimet: objekt, klasë dhe tip, në vazhdim do të flasim për dy kuptime të cilat e veçojnë OOP-në nga paradigmat e tjera. Këtu e kemi fjalën për trashëgiminë dhe polimorfizmin.
 
@@ -130,7 +130,7 @@ këtë rast, klasat e derivuara do t’i trashëgojnë të gjitha atributet dhe 
 
 <img src="images/1_4.png" width="400" height="300">
 
-Figura 1.4: Trashëgimia
+**Figura 1.4: Trashëgimia**
 
 Trashëgimia mënjanon duplifikimin e kodit dhe mundëson ri-përdorimin e tij. Ne mund
 ta përdorim trashëgiminë dhe të krijojmë kategori të “gjërave” dhe raporte me anë të
@@ -159,7 +159,7 @@ mëposhtme:
 
 <img src="images/1_5.png" width="400" height="300">
 
-Figura 1.5: Hierarkia e tipeve në .NET
+**Figura 1.5: Hierarkia e tipeve në .NET**
 
 Klasifikimi i tipeve në platformën .NET bëhet në tri lloje:
 
@@ -172,7 +172,7 @@ CTS. Secili prej tipeve të mësipërme i përmban nën-tipet e tij si më posht
 
 <img src="images/1_6.png" width="400" height="300">
 
-Figura 1.6: Klasifikimi i tipeve në .NET
+**Figura 1.6: Klasifikimi i tipeve në .NET**
 
 Në kapitullin e dytë do të shohim gjerësisht se si të përdoren disa prej tipeve të gatshme të .NET-it dhe se si të modelojmë tipe të tonat të cilat na duhen gjatë zhvillimit të softuerit.
 
@@ -202,7 +202,7 @@ ASP.NET ueb shërbimet funksionojnë si në figurën e mëposhtme:
 
 <img src="images/1_7.png" width="400" height="300">
 
-Figura 1.7: Funksionimi i ASP.NET ueb shërbimeve
+**Figura 1.7: Funksionimi i ASP.NET ueb shërbimeve**
 
 Siç shihet klienti ia dërgon një kërkesë serverit, e cila i dërgohet serverit me SOAP – në
 formatin XML dhe më pas përgjigja do t’i kthehet klientit nga serveri nga i njëjti
@@ -220,25 +220,25 @@ Hapim “Visual Studio”17-n dhe krijojmë një aplikacion të llojit “Window
 
 <img src="images/1_8.png" width="400" height="300">
 
-Figura 1.8: Krijimi i një aplikacioni të llojit “Windows Forms Application”
+**Figura 1.8: Krijimi i një aplikacioni të llojit “Windows Forms Application”**
 
 Forma e vetme e aplikacionit të klientit do të duket kështu:
 
 <img src="images/1_9.png" width="400" height="300">
 
-Figura 1.9: Aplikacioni i klientit
+**Figura 1.9: Aplikacioni i klientit**
 
 Më pas, krijojmë ASP.NET ueb shërbimin d.m.th. një “ASP.NET Web Service Application” si më poshtë:
 
 <img src="images/1_10.png" width="400" height="300">
 
-Figura 1.10: Krijimi i ASP.NET ueb shërbimit
+**Figura 1.10: Krijimi i ASP.NET ueb shërbimit**
 
 Në këtë rast e kemi një solucion18 me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
 
 <img src="images/1_11.png" width="400" height="300">
 
-Figura 1.11: Pjesët e solucionit në “Visual Studio”
+**Figura 1.11: Pjesët e solucionit në “Visual Studio”**
 
 Fillojmë së pari ta programojmë ueb shërbimin:
 
@@ -250,37 +250,37 @@ public class Service1: System.Web.Services.WebService {
  }
 } 
 ```
-Kodi 1.4: Ueb metoda që kthen shumën e dy numrave të plotë
+**Kodi 1.4: Ueb metoda që kthen shumën e dy numrave të plotë**
 
 Le të shohim se si të invokohet ueb metoda e mësipërme:
 
 <img src="images/1_12.png" width="400" height="300">
 
-Figura 1.12: Lista e ueb metodave pas ekzekutimit
+**Figura 1.12: Lista e ueb metodave pas ekzekutimit**
 
 Klikojmë mbi ueb metodën e mësipërme dhe kemi:
 
 <img src="images/1_13.png" width="400" height="300">
 
-Figura 1.13: Invokimi i metodës me parametrat përkatës
+**Figura 1.13: Invokimi i metodës me parametrat përkatës**
 
 Pas invokimit të metodës rezultati do të kthehet nga serveri me SOAP – në formatin XML:
 
 <img src="images/1_14.png" width="400" height="300">
 
-Figura 1.14: Rezultati nga serveri me SOAP – në formatin XML
+**Figura 1.14: Rezultati nga serveri me SOAP – në formatin XML**
 
 Tani le të shohim se si do të lidhet aplikacioni i klientit me ueb shërbimin. Së pari ia shtojmë aplikacionit të klientit referencën e ueb shërbimit:
 
 <img src="images/1_15.png" width="400" height="300">
 
-Figura 1.15: Shtimi i referencës së ueb shërbimit
+**Figura 1.15: Shtimi i referencës së ueb shërbimit**
 
 Dhe më pas e zgjedhim ueb shërbimin:
 
 <img src="images/1_16.png" width="400" height="300">
 
-Figura 1.16: Zgjedhja e ueb shërbimit
+**Figura 1.16: Zgjedhja e ueb shërbimit**
 
 Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”, me këtë rast e kemi krijuar një “Namespace”19 me emrin “ServiceReference1” ku ndodhet klasa me emrin “Service1SoapClient” e cila gjenerohet automatikisht nga “Visual Studio” me anë të së cilës i shfrytëzojmë ueb metodat e ueb shërbimit në fjalë.
 
@@ -294,12 +294,12 @@ private void btnShuma_Click(object sender, EventArgs e) {
  lblShuma.Text += " " + sc.Shuma(a, b);
 }
 ```
-Kodi 1.5: Programimi i formës së aplikacionit të klientit
+**Kodi 1.5: Programimi i formës së aplikacionit të klientit**
 
 Tani le ta ekzekutojmë aplikacionin e klientit dhe ta shohim rezultatin:
 
 <img src="images/1_17.png" width="400" height="300">
 
-Figura 1.17: Ekzekutimi i aplikacionit të klientit
+**Figura 1.17: Ekzekutimi i aplikacionit të klientit**
 
 Në vazhdim do të shohim se si të zhvillohet një aplikacion i tërë duke i përdorur ueb shërbimet dhe në praktikë do ta shohim rëndësinë, efikasitetin, lehtësinë e zhvillimit të aplikacioneve të shpërndara me anë të ueb shërbimeve.
