@@ -93,7 +93,7 @@ Shohim organizimin e pjesëve të GUI-së aeroportit:
 
 Shohim organizimin e pjesëve të GUI-së agjensionit:
 
-**Figura 2.11: Organizimi i GUI-së së agjensionit
+**Figura 2.11: Organizimi i GUI-së së agjensionit**
 
 Shohim organizimin e Ueb Shërbimit:
 
