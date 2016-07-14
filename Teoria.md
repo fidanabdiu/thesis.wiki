@@ -254,7 +254,7 @@ public class Service1: System.Web.Services.WebService {
 
 Le të shohim se si të invokohet ueb metoda e mësipërme:
 
-<img src="images/1_12.png" width="400" height="300">
+<img src="images/1_12.png">
 
 **Figura 1.12: Lista e ueb metodave pas ekzekutimit**
 
