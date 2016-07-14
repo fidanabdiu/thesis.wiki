@@ -4,7 +4,7 @@ dhe do të shohim se si të zgjidhet ai duke i
 përdorur teknikat e programimit të orientuar
 kah objektet si dhe ueb shërbimet.
 
-#2.1. Përkufizimi i problemit
+##2.1. Përkufizimi i problemit
 Duke marrë parasysh numrin e madh të agjensioneve turistike si dhe nevojën e tyre për
 të qenë të informuar në lidhje me fluturimet e aeroplanëve dhe rezervimin e tyre, është
 kërkuar nga një aeroport që të zhvillohet një aplikacion i shpërndarë (për rezervimin e
@@ -16,7 +16,7 @@ shfrytëzojnë të dhënat në bazën e të dhënave të aeroportit nga distanca
 * Rezervimet
 * Udhëtarët
 
-#2.2. Zgjidhja e problemit
+##2.2. Zgjidhja e problemit
 
 Sistemet e shpërndara në rastin tonë do ta kenë arkitekturën si në figurën e mëposhtme:
 
