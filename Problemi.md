@@ -66,18 +66,18 @@ Figura 2.6: Diagrami relacional i bazës së të dhënave
 
 Siç mund të shihet baza e të dhënave përbëhet prej këtyre entiteteve:
 
-Linjat ajrore Tipet e aeroplanëve (Mund të jetë p.sh. Boeing)
-Markat e aeroplanëve (Mund të jetë p.sh. 777)
-Aeroplanët
-Shtetet
-Qytetet
-Përdoruesit e aeroportit
-Agjensionet
-Përdoruesit e agjensioneve
-Udhëtarët
-Fluturimet
-Rezervimet
-Ulëset (Cilit aeroplan i takon, cilin numër e ka, a është e lirë ulësja)
+* Linjat ajrore Tipet e aeroplanëve (Mund të jetë p.sh. Boeing)
+* Markat e aeroplanëve (Mund të jetë p.sh. 777)
+* Aeroplanët
+* Shtetet
+* Qytetet
+* Përdoruesit e aeroportit
+* Agjensionet
+* Përdoruesit e agjensioneve
+* Udhëtarët
+* Fluturimet
+* Rezervimet
+* Ulëset (Cilit aeroplan i takon, cilin numër e ka, a është e lirë ulësja)
 
 Shohim diagramin e klasave të biznes logjikës:
 
@@ -114,58 +114,90 @@ public PerdoruesiAgjensionit Kycu(string pseudonimi, string fjalekalimi) {
 
 Kodi 2.1: Ueb metoda e kyçjes së përdoruesve të agjensionit
 
-Ueb metoda e mëposhtme mundëson regjistrimin e përdoruesve të ri: [WebMethod] public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit pa) { PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa); padb.Shkruaj(); return pa; } Kodi 2.2: Ueb metoda që mundëson regjistrimin e përdoruesit të ri Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve: [WebMethod] public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa) { PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa); padb.Ndrysho(); return pa; } Kodi 2.3: Ueb metoda që mundëson ndryshimin e të dhënave të përdoruesve
-Aplikacion i shpërndarë në platformën .NET – C#
-Punim diplome – Fidan B. Abdiu 31
+Ueb metoda e mëposhtme mundëson regjistrimin e përdoruesve të ri: 
+
+```csharp
+[WebMethod]
+public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit pa) {
+ PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
+ padb.Shkruaj();
+ return pa;
+}
+```
+Kodi 2.2: Ueb metoda që mundëson regjistrimin e përdoruesit të ri
+
+Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
+
+```csharp
+[WebMethod] public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa) {
+ PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
+ padb.Ndrysho();
+ return pa;
+}
+```
+Kodi 2.3: Ueb metoda që mundëson ndryshimin e të dhënave të përdoruesve
+
 Shohim ekzekutimin e ueb shërbimit:
+
 Figura 2.13: Ekzekutimi i ueb shërbimit
-Aplikacion i shpërndarë në platformën .NET – C#
-Punim diplome – Fidan B. Abdiu 32
+
 Le ta shohim se si të invokohet metoda e kyçjes së përdoruesve të agjensioneve. Japim të dhënat si në figurën e mëposhtme:
-Figura 2.14: Invokimi i ueb metodës kyçu me parametrat përkatës Nëse të dhënat janë të sakta si në rastin e mësipërm, atëherë ueb metoda e kyçjes kthen objekt të tipit të përdoruesit të agjensionit (shih kodin 2.1), i cili objekt tani është i serializuar dhe i kthehet klientit në formatin XML si më poshtë:
+
+Figura 2.14: Invokimi i ueb metodës kyçu me parametrat përkatës
+
+Nëse të dhënat janë të sakta si në rastin e mësipërm, atëherë ueb metoda e kyçjes kthen objekt të tipit të përdoruesit të agjensionit (shih kodin 2.1), i cili objekt tani është i serializuar dhe i kthehet klientit në formatin XML si më poshtë:
+
 Figura 2.15: Kthimi i objektit në formatin XML
-Aplikacion i shpërndarë në platformën .NET – C#
-Punim diplome – Fidan B. Abdiu 33
+
 Nëse të dhënat i japim gabim si më poshtë:
-Figura 2.16: Invokimi i ueb metodës së kyçjes me parametra gabim Atëherë klientit si përgjigje do t’i kthehet objekt “null” dhe me këtë rast përfundojmë se përdoruesi me të dhëna të tilla nuk ekziston në bazën e të dhënave:
-Figura 2.17: Kthimi i objektit “null” Problemi kryesor deri më tani është se si aplikacioni i klientit do t’i konsumojë ueb metodat e ueb shërbimit. Për ta kuptuar këtë më mirë, si shembull do ta marrim vetëm formën e kyçjes së klientit (agjensionit turistik) e cila duket si më poshtë:
+
+Figura 2.16: Invokimi i ueb metodës së kyçjes me parametra gabim
+
+Atëherë klientit si përgjigje do t’i kthehet objekt “null” dhe me këtë rast përfundojmë se përdoruesi me të dhëna të tilla nuk ekziston në bazën e të dhënave:
+
+Figura 2.17: Kthimi i objektit “null”
+
+Problemi kryesor deri më tani është se si aplikacioni i klientit do t’i konsumojë ueb metodat e ueb shërbimit. Për ta kuptuar këtë më mirë, si shembull do ta marrim vetëm formën e kyçjes së klientit (agjensionit turistik) e cila duket si më poshtë:
+
 Figura 2.18: Dritarja e kyçjes së agjensioneve turistike
-Aplikacion i shpërndarë në platformën .NET – C#
-Punim diplome – Fidan B. Abdiu 34
-Përdoruesi me këtë rast i jep të dhënat si në figurën e mësipërme dhe klikon mbi butonin “Ekzekuto” dhe kyçet në sistem. Ajo se çfarë ndodhë me të vërtetë kur përdoruesi klikon mbi butonin “Ekzekuto” për tu kyçur në sistem, më së miri mund të shihet nga kodi i mposhtëm: private void btnOK_Click(object sender, EventArgs e) { if (txtPseudonimi.Text.Length == 0 || txtFjalekalimi.Text.Length == 0) { Mesazhi("Të gjitha fushat duhet të plotësohen"); } else { WSSoapClient sc = new WSSoapClient(); PerdoruesiAgjensionit pa = sc.Kycu(txtPseudonimi.Text, txtFjalekalimi.Text); if (pa != null) { Veglat.Veglat.PerdoruesiIKycur = pa; DialogResult = DialogResult.OK; return; } Mesazhi("Gabim pseudonimi apo fjalëkalimi"); } } Kodi 2.4: Ngjarja me rastin e kyçjes së klientëve në sistem Siç mund të shihet nga kodi i mësipërm, algoritmi është ky: Shikohet nëse fusha e pseudonimit dhe fjalëkalimit janë të zbrazëta, nëse po atëherë paraqitet mesazhi ku i tregohet klientit që t’i japë të dhënat e tij. Përndryshe, instancohet referenca e ueb shërbimit (krijohet një objekt me anë të cilit do t’i konsumojmë ueb metodat e ueb shërbimit). Meqë ueb shërbimi e ka të definuar ueb metodën e kyçjes së përdoruesve të agjensioneve, e cila në rastin kur të dhënat e përdoruesit janë të sakta kthen objekt të tipit të përdoruesit të agjensionit apo “null” në rastin kur të dhënat janë jo të sakta (shih kodin 2.1), atëherë e krijojmë një objekt të tipit të përdoruesit. Nëse objekti është i ndryshëm nga “null” (d.m.th. përdoruesi ekziston në bazë), atëherë objektin e tillë e ruajmë si atribut publik në klasën “Veglat” në mënyrë që pas kyçjes së përdoruesit të mund t’i ruajmë veprimet e tij në sistem (sikurse sesionet në ueb aplikacione), përndryshe paraqitet mesazhi që të dhënat janë gabim.
-Aplikacion i shpërndarë në platformën .NET – C#
-Punim diplome – Fidan B. Abdiu 35
+
+Përdoruesi me këtë rast i jep të dhënat si në figurën e mësipërme dhe klikon mbi butonin “Ekzekuto” dhe kyçet në sistem. Ajo se çfarë ndodhë me të vërtetë kur përdoruesi klikon mbi butonin “Ekzekuto” për tu kyçur në sistem, më së miri mund të shihet nga kodi i mposhtëm:
+
+```csharp
+private void btnOK_Click(object sender, EventArgs e) {
+ if (txtPseudonimi.Text.Length == 0 || txtFjalekalimi.Text.Length == 0) {
+  Mesazhi("Të gjitha fushat duhet të plotësohen");
+ } else {
+  WSSoapClient sc = new WSSoapClient();
+  PerdoruesiAgjensionit pa = sc.Kycu(txtPseudonimi.Text, txtFjalekalimi.Text);
+  if (pa != null) {
+   Veglat.Veglat.PerdoruesiIKycur = pa;
+   DialogResult = DialogResult.OK;
+   return;
+  }
+  Mesazhi("Gabim pseudonimi apo fjalëkalimi");
+ }
+}
+```
+Kodi 2.4: Ngjarja me rastin e kyçjes së klientëve në sistem
+
+Siç mund të shihet nga kodi i mësipërm, algoritmi është ky:
+
+* Shikohet nëse fusha e pseudonimit dhe fjalëkalimit janë të zbrazëta, nëse po atëherë paraqitet mesazhi ku i tregohet klientit që t’i japë të dhënat e tij.
+* Përndryshe, instancohet referenca e ueb shërbimit (krijohet një objekt me anë të cilit do t’i konsumojmë ueb metodat e ueb shërbimit).
+* Meqë ueb shërbimi e ka të definuar ueb metodën e kyçjes së përdoruesve të agjensioneve, e cila në rastin kur të dhënat e përdoruesit janë të sakta kthen objekt të tipit të përdoruesit të agjensionit apo “null” në rastin kur të dhënat janë jo të sakta (shih kodin 2.1), atëherë e krijojmë një objekt të tipit të përdoruesit.
+* Nëse objekti është i ndryshëm nga “null” (d.m.th. përdoruesi ekziston në bazë), atëherë objektin e tillë e ruajmë si atribut publik në klasën “Veglat” në mënyrë që pas kyçjes së përdoruesit të mund t’i ruajmë veprimet e tij në sistem (sikurse sesionet në ueb aplikacione), përndryshe paraqitet mesazhi që të dhënat janë gabim.
+
 Siç u pa deri më tani aplikacioni funksionon në këtë mënyrë:
-Klienti
-GUI e
-agjensionit
-HTTP
-SOAP
-Ueb Serveri
-Serveri i bazës
-Të dhënat
-në MS SQL
-Server
-LAN
-Ueb shërbimi
-(http://…/.asmx)
-Biznes
-logjika (.dll)
-Shtresa e
-të dhënave
-(.dll)
-Dërgo të
-dhënat
-Merri objektet nga
-biznes logjika
-Objektet e marra mbushi
-me vlera nga baza
+
 Figura 2.19: Funksionaliteti i aplikacionit
+
 Le të supozojmë se klienti dëshiron ta marrë komplet listën e fluturimeve nga baza e të
 dhënave të aeroportit. Nga figura e mësipërme shohim se algoritmi do të jetë:
-Klienti klikon mbi butonin “Fresko” që ndodhet në dritaren e fluturimeve dhe ky
+
+* Klienti klikon mbi butonin “Fresko” që ndodhet në dritaren e fluturimeve dhe ky
 mesazh i dërgohet ueb serverit ku ndodhet ueb shërbimi.
-Ueb shërbimi e përmban ueb metodën e leximit të fluturimeve, e cila në rastin
+* Ueb shërbimi e përmban ueb metodën e leximit të fluturimeve, e cila në rastin
 kur vjen kërkesa nga klientët, krijon një listë me objekte të tipit të fluturimit
 (objektet i merr nga biznes logjika) dhe më pas kjo listë me objekte pa vlera i
 dërgohet shtresës së të dhënave e cila ka për detyrë komunikimin me serverin ku
