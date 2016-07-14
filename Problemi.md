@@ -20,23 +20,23 @@ shfrytëzojnë të dhënat në bazën e të dhënave të aeroportit nga distanca
 
 Sistemet e shpërndara në rastin tonë do ta kenë arkitekturën si në figurën e mëposhtme:
 
-Figura 2.1: Arkitektura e sistemeve
+**Figura 2.1: Arkitektura e sistemeve**
 
 Siç mund të shihet nga figura e mësipërme, punëtorët e aeroportit duke qenë në kontakt të drejtpërdrejtë me serverin ku ndodhet baza e të dhënave, bëjnë shtimin e fluturimeve në bazë, ndërsa klientët (agjensionet turistike) nga distanca me anë të internetit lidhen me serverin ku ndodhet baza e të dhënave me ndërmjetësimin e ueb serverit (ku ndodhet ueb shërbimi) dhe i shfrytëzojnë të dhënat (bëjnë rezervimin e fluturimeve).
 
 Teknologjia e përdorur do të jetë platforma .NET. Baza e të dhënave do të zhvillohet në “MS SQL Server 2005”20:
 
-Figura 2.2: “MS SQL Server 2005”
+**Figura 2.2: “MS SQL Server 2005”**
 
 Ndërsa aplikacioni do të zhvillohet në “Visual Studio 2008”:
 
-Figura 2.3: “Visual Studio 2008”
+**Figura 2.3: “Visual Studio 2008”**
 
 Lloji i aplikacionit do të jetë “Windows Forms Application”.
 
 Baza e të dhënave do të përbëhet prej tabelave të cilat do të caktohen në varësi të numrit dhe natyrës së entiteteve, si dhe procedurat e ruajtura me anë të cilave të dhënat do të lexohen, ndryshohen, shtohen dhe fshihen. Shohim figurën:
 
-Figura 2.4: Baza e të dhënave
+**Figura 2.4: Baza e të dhënave**
 
 Në mënyrë që aplikacioni të funksionojë në mënyrë efikase, të dhënat të mund të transmetohen shpejtë, aplikacioni ynë do të ndahet në këto shtresa:
 
@@ -46,7 +46,7 @@ Në mënyrë që aplikacioni të funksionojë në mënyrë efikase, të dhënat 
 * Agjensioni turistik (GUI)
 * Ueb Shërbimi (bashkësi e ueb metodave)
 
-Figura 2.5: Aplikacioni
+**Figura 2.5: Aplikacioni**
 
 Biznes logjika është librari e klasave të cilat modelojnë-definojnë objektet. Biznes logjika paraqet themelin e aplikacionit dhe shfrytëzohet si referencë nga të gjitha pjesët e tjera të aplikacionit.
 
@@ -62,7 +62,7 @@ Gjatë zhvillimit të softuerit do të përdoren teknikat e zhvillimit të softu
 
 Në vijim do ta bëjmë një analizë më të detajuar të sistemit. Në këtë pikë do ta shohim diagramin relacional të bazës së të dhënave si dhe diagramin e klasave të biznes logjikës, shtresës së të dhënave, GUI-së së aeroportit dhe të GUI-së së agjensionit. Shohim diagramin relacional të bazës së të dhënave:
 
-Figura 2.6: Diagrami relacional i bazës së të dhënave
+**Figura 2.6: Diagrami relacional i bazës së të dhënave**
 
 Siç mund të shihet baza e të dhënave përbëhet prej këtyre entiteteve:
 
@@ -81,21 +81,23 @@ Siç mund të shihet baza e të dhënave përbëhet prej këtyre entiteteve:
 
 Shohim diagramin e klasave të biznes logjikës:
 
-Figura 2.7: Personi (klasë abstrakte), udhëtari dhe përdoruesit
+**Figura 2.7: Personi (klasë abstrakte), udhëtari dhe përdoruesit**
 
 Shohim diagramin e klasave të shtresës së të dhënave:
 
-Figura 2.9: Shtresa e të dhënave
+**Figura 2.9: Shtresa e të dhënave**
 
 Shohim organizimin e pjesëve të GUI-së aeroportit:
 
-Figura 2.10: Organizimi i GUI-së së aeroportit
+**Figura 2.10: Organizimi i GUI-së së aeroportit**
 
 Shohim organizimin e pjesëve të GUI-së agjensionit:
 
-Figura 2.11: Organizimi i GUI-së së agjensionit Shohim organizimin e Ueb Shërbimit:
+**Figura 2.11: Organizimi i GUI-së së agjensionit
 
-Figura 2.12: Organizimi i Ueb Shërbimit
+Shohim organizimin e Ueb Shërbimit:
+
+**Figura 2.12: Organizimi i Ueb Shërbimit**
 
 Shohim në detaje disa prej ueb metodave të ueb shërbimit. Ueb metoda e mëposhtme ua mundëson përdoruesve të agjensioneve kyçjen në sistem:
 
@@ -111,8 +113,7 @@ public PerdoruesiAgjensionit Kycu(string pseudonimi, string fjalekalimi) {
  return null;
 }
 ```
-
-Kodi 2.1: Ueb metoda e kyçjes së përdoruesve të agjensionit
+**Kodi 2.1: Ueb metoda e kyçjes së përdoruesve të agjensionit**
 
 Ueb metoda e mëposhtme mundëson regjistrimin e përdoruesve të ri: 
 
@@ -124,7 +125,7 @@ public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit 
  return pa;
 }
 ```
-Kodi 2.2: Ueb metoda që mundëson regjistrimin e përdoruesit të ri
+**Kodi 2.2: Ueb metoda që mundëson regjistrimin e përdoruesit të ri**
 
 Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
 
@@ -135,31 +136,31 @@ Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
  return pa;
 }
 ```
-Kodi 2.3: Ueb metoda që mundëson ndryshimin e të dhënave të përdoruesve
+**Kodi 2.3: Ueb metoda që mundëson ndryshimin e të dhënave të përdoruesve**
 
 Shohim ekzekutimin e ueb shërbimit:
 
-Figura 2.13: Ekzekutimi i ueb shërbimit
+**Figura 2.13: Ekzekutimi i ueb shërbimit**
 
 Le ta shohim se si të invokohet metoda e kyçjes së përdoruesve të agjensioneve. Japim të dhënat si në figurën e mëposhtme:
 
-Figura 2.14: Invokimi i ueb metodës kyçu me parametrat përkatës
+**Figura 2.14: Invokimi i ueb metodës kyçu me parametrat përkatës**
 
 Nëse të dhënat janë të sakta si në rastin e mësipërm, atëherë ueb metoda e kyçjes kthen objekt të tipit të përdoruesit të agjensionit (shih kodin 2.1), i cili objekt tani është i serializuar dhe i kthehet klientit në formatin XML si më poshtë:
 
-Figura 2.15: Kthimi i objektit në formatin XML
+**Figura 2.15: Kthimi i objektit në formatin XML**
 
 Nëse të dhënat i japim gabim si më poshtë:
 
-Figura 2.16: Invokimi i ueb metodës së kyçjes me parametra gabim
+**Figura 2.16: Invokimi i ueb metodës së kyçjes me parametra gabim**
 
 Atëherë klientit si përgjigje do t’i kthehet objekt “null” dhe me këtë rast përfundojmë se përdoruesi me të dhëna të tilla nuk ekziston në bazën e të dhënave:
 
-Figura 2.17: Kthimi i objektit “null”
+**Figura 2.17: Kthimi i objektit “null”**
 
 Problemi kryesor deri më tani është se si aplikacioni i klientit do t’i konsumojë ueb metodat e ueb shërbimit. Për ta kuptuar këtë më mirë, si shembull do ta marrim vetëm formën e kyçjes së klientit (agjensionit turistik) e cila duket si më poshtë:
 
-Figura 2.18: Dritarja e kyçjes së agjensioneve turistike
+**Figura 2.18: Dritarja e kyçjes së agjensioneve turistike**
 
 Përdoruesi me këtë rast i jep të dhënat si në figurën e mësipërme dhe klikon mbi butonin “Ekzekuto” dhe kyçet në sistem. Ajo se çfarë ndodhë me të vërtetë kur përdoruesi klikon mbi butonin “Ekzekuto” për tu kyçur në sistem, më së miri mund të shihet nga kodi i mposhtëm:
 
@@ -179,7 +180,7 @@ private void btnOK_Click(object sender, EventArgs e) {
  }
 }
 ```
-Kodi 2.4: Ngjarja me rastin e kyçjes së klientëve në sistem
+**Kodi 2.4: Ngjarja me rastin e kyçjes së klientëve në sistem**
 
 Siç mund të shihet nga kodi i mësipërm, algoritmi është ky:
 
@@ -190,7 +191,7 @@ Siç mund të shihet nga kodi i mësipërm, algoritmi është ky:
 
 Siç u pa deri më tani aplikacioni funksionon në këtë mënyrë:
 
-Figura 2.19: Funksionaliteti i aplikacionit
+**Figura 2.19: Funksionaliteti i aplikacionit**
 
 Le të supozojmë se klienti dëshiron ta marrë komplet listën e fluturimeve nga baza e të
 dhënave të aeroportit. Nga figura e mësipërme shohim se algoritmi do të jetë:
