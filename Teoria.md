@@ -266,7 +266,7 @@ Klikojmë mbi ueb metodën e mësipërme dhe kemi:
 
 Pas invokimit të metodës rezultati do të kthehet nga serveri me SOAP – në formatin XML:
 
-<img src="images/1_14.png" width="400" height="300">
+<img src="images/1_14.png">
 
 **Figura 1.14: Rezultati nga serveri me SOAP – në formatin XML**
 
