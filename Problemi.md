@@ -20,7 +20,7 @@ shfrytëzojnë të dhënat në bazën e të dhënave të aeroportit nga distanca
 
 Sistemet e shpërndara në rastin tonë do ta kenë arkitekturën si në figurën e mëposhtme:
 
-<img src="images/2_1.png" width="400" height="300">
+<img src="images/2_1.png">
 
 **Figura 2.1: Arkitektura e sistemeve**
 
@@ -28,13 +28,13 @@ Siç mund të shihet nga figura e mësipërme, punëtorët e aeroportit duke qen
 
 Teknologjia e përdorur do të jetë platforma .NET. Baza e të dhënave do të zhvillohet në “MS SQL Server 2005”20:
 
-<img src="images/2_2.png" width="400" height="300">
+<img src="images/2_2.png">
 
 **Figura 2.2: “MS SQL Server 2005”**
 
 Ndërsa aplikacioni do të zhvillohet në “Visual Studio 2008”:
 
-<img src="images/2_3.png" width="400" height="300">
+<img src="images/2_3.png">
 
 **Figura 2.3: “Visual Studio 2008”**
 
@@ -42,7 +42,7 @@ Lloji i aplikacionit do të jetë “Windows Forms Application”.
 
 Baza e të dhënave do të përbëhet prej tabelave të cilat do të caktohen në varësi të numrit dhe natyrës së entiteteve, si dhe procedurat e ruajtura me anë të cilave të dhënat do të lexohen, ndryshohen, shtohen dhe fshihen. Shohim figurën:
 
-<img src="images/2_4.png" width="400" height="300">
+<img src="images/2_4.png">
 
 **Figura 2.4: Baza e të dhënave**
 
@@ -54,7 +54,7 @@ Në mënyrë që aplikacioni të funksionojë në mënyrë efikase, të dhënat 
 * Agjensioni turistik (GUI)
 * Ueb Shërbimi (bashkësi e ueb metodave)
 
-<img src="images/2_5.png" width="400" height="300">
+<img src="images/2_5.png">
 
 **Figura 2.5: Aplikacioni**
 
@@ -72,7 +72,7 @@ Gjatë zhvillimit të softuerit do të përdoren teknikat e zhvillimit të softu
 
 Në vijim do ta bëjmë një analizë më të detajuar të sistemit. Në këtë pikë do ta shohim diagramin relacional të bazës së të dhënave si dhe diagramin e klasave të biznes logjikës, shtresës së të dhënave, GUI-së së aeroportit dhe të GUI-së së agjensionit. Shohim diagramin relacional të bazës së të dhënave:
 
-<img src="images/2_6.png" width="400" height="300">
+<img src="images/2_6.png">
 
 **Figura 2.6: Diagrami relacional i bazës së të dhënave**
 
@@ -93,31 +93,31 @@ Siç mund të shihet baza e të dhënave përbëhet prej këtyre entiteteve:
 
 Shohim diagramin e klasave të biznes logjikës:
 
-<img src="images/2_7.png" width="400" height="300">
+<img src="images/2_7.png">
 
 **Figura 2.7: Personi (klasë abstrakte), udhëtari dhe përdoruesit**
 
 Shohim diagramin e klasave të shtresës së të dhënave:
 
-<img src="images/2_9.png" width="400" height="300">
+<img src="images/2_9.png">
 
 **Figura 2.9: Shtresa e të dhënave**
 
 Shohim organizimin e pjesëve të GUI-së aeroportit:
 
-<img src="images/2_10.png" width="400" height="300">
+<img src="images/2_10.png">
 
 **Figura 2.10: Organizimi i GUI-së së aeroportit**
 
 Shohim organizimin e pjesëve të GUI-së agjensionit:
 
-<img src="images/2_11.png" width="400" height="300">
+<img src="images/2_11.png">
 
 **Figura 2.11: Organizimi i GUI-së së agjensionit**
 
 Shohim organizimin e Ueb Shërbimit:
 
-<img src="images/2_12.png" width="400" height="300">
+<img src="images/2_12.png">
 
 **Figura 2.12: Organizimi i Ueb Shërbimit**
 
@@ -162,37 +162,37 @@ Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
 
 Shohim ekzekutimin e ueb shërbimit:
 
-<img src="images/2_13.png" width="400" height="300">
+<img src="images/2_13.png">
 
 **Figura 2.13: Ekzekutimi i ueb shërbimit**
 
 Le ta shohim se si të invokohet metoda e kyçjes së përdoruesve të agjensioneve. Japim të dhënat si në figurën e mëposhtme:
 
-<img src="images/2_14.png" width="400" height="300">
+<img src="images/2_14.png">
 
 **Figura 2.14: Invokimi i ueb metodës kyçu me parametrat përkatës**
 
 Nëse të dhënat janë të sakta si në rastin e mësipërm, atëherë ueb metoda e kyçjes kthen objekt të tipit të përdoruesit të agjensionit (shih kodin 2.1), i cili objekt tani është i serializuar dhe i kthehet klientit në formatin XML si më poshtë:
 
-<img src="images/2_15.png" width="400" height="300">
+<img src="images/2_15.png">
 
 **Figura 2.15: Kthimi i objektit në formatin XML**
 
 Nëse të dhënat i japim gabim si më poshtë:
 
-<img src="images/2_16.png" width="400" height="300">
+<img src="images/2_16.png">
 
 **Figura 2.16: Invokimi i ueb metodës së kyçjes me parametra gabim**
 
 Atëherë klientit si përgjigje do t’i kthehet objekt “null” dhe me këtë rast përfundojmë se përdoruesi me të dhëna të tilla nuk ekziston në bazën e të dhënave:
 
-<img src="images/2_17.png" width="400" height="300">
+<img src="images/2_17.png">
 
 **Figura 2.17: Kthimi i objektit “null”**
 
 Problemi kryesor deri më tani është se si aplikacioni i klientit do t’i konsumojë ueb metodat e ueb shërbimit. Për ta kuptuar këtë më mirë, si shembull do ta marrim vetëm formën e kyçjes së klientit (agjensionit turistik) e cila duket si më poshtë:
 
-<img src="images/2_18.png" width="400" height="300">
+<img src="images/2_18.png">
 
 **Figura 2.18: Dritarja e kyçjes së agjensioneve turistike**
 
@@ -225,7 +225,7 @@ Siç mund të shihet nga kodi i mësipërm, algoritmi është ky:
 
 Siç u pa deri më tani aplikacioni funksionon në këtë mënyrë:
 
-<img src="images/2_19.png" width="400" height="300">
+<img src="images/2_19.png">
 
 **Figura 2.19: Funksionaliteti i aplikacionit**
 
