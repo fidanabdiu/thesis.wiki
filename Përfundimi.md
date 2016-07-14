@@ -24,7 +24,9 @@ Ajo se çfarë kemi bërë në këtë punim është pikërisht zbatimi i parimit
 Ku funksionalitetin e secilës prej pjesëve të aplikacionit mund ta kuptojmë përmes
 figurës së mëposhtme:
 
-Figura 4.1: Funksionaliteti i aplikacionit
+<img src="images/2_19.png">
+
+**Figura 4.1: Funksionaliteti i aplikacionit**
 
 Pra në shtresën e GUI-së bënë pjesë aplikacioni i agjensionit (aty ndodhen format për
 manipulimin me të dhënat), në shtresën e përpunimit bënë pjesë ueb shërbimi (së
