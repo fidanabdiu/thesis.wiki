@@ -77,56 +77,56 @@ Normalisht, pyetjet e mësipërme do të mbesin sfidë për të ardhmen.
 
 [1]
 
-Titulli: “Distributed Systems – Principles and Paradigms”
-Autorët: Andrew S. Tanenbaum, Maarten Van Steen
-Botuesi: Prentice Hall, SHBA
+Titulli: “Distributed Systems – Principles and Paradigms”;
+Autorët: Andrew S. Tanenbaum, Maarten Van Steen;
+Botuesi: Prentice Hall, SHBA;
 ISBN: 0-13-088893-1
 
 [2]
 
-Titulli: “Object-Oriented Analysis & Design”
-Autori: Mike O’Docherty
-Botuesi: John Wiley & Sons, SHBA
+Titulli: “Object-Oriented Analysis & Design”;
+Autori: Mike O’Docherty;
+Botuesi: John Wiley & Sons, SHBA;
 ISBN: 0-470-09240-8
 
 [3]
 
-Titulli: “Teach Yourself Object Oriented Programming in 21 Days”
-Autori: Tony Sintes
-Botuesi: Sams, SHBA
+Titulli: “Teach Yourself Object Oriented Programming in 21 Days”;
+Autori: Tony Sintes;
+Botuesi: Sams, SHBA;
 ISBN: 0-672-32109-2
 
 [4]
 
-Titulli: “C# Class Design Handbook – Coding Effective Classes”
-Autori: Richard Conway
-Botuesi: Apress, SHBA
+Titulli: “C# Class Design Handbook – Coding Effective Classes”;
+Autori: Richard Conway;
+Botuesi: Apress, SHBA;
 ISBN: 1590592573
 
 [5]
 
-Titulli: “Microsoft Distributed Applications – Integrating XML Web Services and .NET Remoting”
-Autori: Matthew MacDonald
-Botuesi: Microsoft Press, SHBA
+Titulli: “Microsoft Distributed Applications – Integrating XML Web Services and .NET Remoting”;
+Autori: Matthew MacDonald;
+Botuesi: Microsoft Press, SHBA;
 ISBN: 0-7356-1933-6
 
 [6]
 
-Titulli: “Learning XML”
-Autori: Erik T. Ray
-Botuesi: O’Reilly, SHBA
+Titulli: “Learning XML”;
+Autori: Erik T. Ray;
+Botuesi: O’Reilly, SHBA;
 ISBN: 0-59600-046-4
 
 [7]
 
-Titulli: “Professional Visual Studio 2008”
-Autorët: Nick Randolph, David Gardner
-Botuesi: Wiley, SHBA
+Titulli: “Professional Visual Studio 2008”;
+Autorët: Nick Randolph, David Gardner;
+Botuesi: Wiley, SHBA;
 ISBN: 978-0-470-229880
 
 [8]
 
-Titulli: “Professional SQL Server 2005 Programming”
-Autori: Robert Vieira
-Botuesi: Wiley, SHBA
+Titulli: “Professional SQL Server 2005 Programming”;
+Autori: Robert Vieira;
+Botuesi: Wiley, SHBA;
 ISBN: 0-7645-8434-0
