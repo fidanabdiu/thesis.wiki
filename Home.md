@@ -16,10 +16,10 @@ Goal of this thesis is to see the application of the .NET – C# platform in dev
   1. Hyrje në sistemet e shpërndara
   2. Programimi i orientuar kah objektet dhe platforma .NET – C#
   3. Ueb Shërbimet
-2. [Problemi](https://github.com/fidanabdiu/thesis/wiki/teoria)
+2. [Problemi](https://github.com/fidanabdiu/thesis/wiki/problemi)
   1. Përkufizimi i problemit
   2. Zgjidhja e problemit
-3. [Rezultatet](https://github.com/fidanabdiu/thesis/wiki/teoria)
+3. [Rezultatet](https://github.com/fidanabdiu/thesis/wiki/rezultatet)
   1. Instalimi i aplikacionit të aeroportit
   2. Kyçja e përdoruesve të aeroportit në sistem
   3. Shtimi i një fluturimi
