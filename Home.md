@@ -26,7 +26,7 @@ Goal of this thesis is to see the application of the .NET – C# platform in dev
   4. Instalimi i aplikacionit të agjensioneve turistike
   5. Kyçja e përdoruesve të agjensioneve në sistem
   6. Rezervimi i një fluturimi
-4. [Përfundimi](https://github.com/fidanabdiu/thesis/wiki/teoria)
+4. [Përfundimi](https://github.com/fidanabdiu/thesis/wiki/përfundimi)
   1. Çfarë është arritur ?
   2. Një përmbledhje e zgjidhjes së problemit
   3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
