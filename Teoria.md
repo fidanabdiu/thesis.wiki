@@ -23,7 +23,7 @@ Në vazhdim do të flasim për modelin “Client-Server”6. Në modelin “Clie
 
 Në figurën e mëposhtme mund ta shohim komunikimin ndërmjet serverit dhe klientit:
 
-<img src="images/1_1.png" width="400" height="300">
+<img src="images/1_1.png">
 
 **Figura 1.1: Modeli “Client-Server”**
 
@@ -58,7 +58,7 @@ Objekti është një entitet, është një emër, është gjithçka që mund ta 
 
 Sikurse jeta e përditshme që përbëhet prej objekteve ashtu përbëhet edhe softueri i orientuar kah objektet. Në një gjuhë programuese të orientuar kah objektet, çdo gjë është objekt, duke filluar prej tipeve12 më të thjeshta deri te ato më komplekset.[3]
 
-<img src="images/1_2.png" width="400" height="300">
+<img src="images/1_2.png">
 
 **Figura 1.2: Objekte nga jeta e përditshme[2]**
 
@@ -110,7 +110,7 @@ Console.ReadKey();
 
 Si rezultat në “Console”14 do të shohim:
 
-<img src="images/1_3.png" width="400" height="300">
+<img src="images/1_3.png">
 
 **Figura 1.3: Rezultati në “Console”**
 
@@ -128,7 +128,7 @@ krye, të cilës i referohemi si klasë bazë dhe të tri klasat tjera si klasa 
 këtë rast, klasat e derivuara do t’i trashëgojnë të gjitha atributet dhe sjelljet e klasës bazë
 (deri sa ato nuk janë private15).[4] Shohim figurën:
 
-<img src="images/1_4.png" width="400" height="300">
+<img src="images/1_4.png">
 
 **Figura 1.4: Trashëgimia**
 
@@ -157,7 +157,7 @@ numër i madh gjuhësh programuese siç janë: C#, Visual Basic, J#, C++, etj. N
 gjitha tipet janë të derivuara nga tipi “System.Object” e cila mund të shihet në figurën e
 mëposhtme:
 
-<img src="images/1_5.png" width="400" height="300">
+<img src="images/1_5.png">
 
 **Figura 1.5: Hierarkia e tipeve në .NET**
 
@@ -170,7 +170,7 @@ Klasifikimi i tipeve në platformën .NET bëhet në tri lloje:
 Klasifikimi i mësipërm i tipeve në .NET njihet si “Common Type System” apo shkurt
 CTS. Secili prej tipeve të mësipërme i përmban nën-tipet e tij si më poshtë:
 
-<img src="images/1_6.png" width="400" height="300">
+<img src="images/1_6.png">
 
 **Figura 1.6: Klasifikimi i tipeve në .NET**
 
@@ -200,7 +200,7 @@ metoda 16 të cilat mund të invokohen nga distanca.
 
 ASP.NET ueb shërbimet funksionojnë si në figurën e mëposhtme:
 
-<img src="images/1_7.png" width="400" height="300">
+<img src="images/1_7.png">
 
 **Figura 1.7: Funksionimi i ASP.NET ueb shërbimeve**
 
@@ -218,25 +218,25 @@ kur i jepen për llogaritje.
 
 Hapim “Visual Studio”17-n dhe krijojmë një aplikacion të llojit “Windows Forms Application”, e emërojmë për shembull “Klienti” si më poshtë:
 
-<img src="images/1_8.png" width="400" height="300">
+<img src="images/1_8.png">
 
 **Figura 1.8: Krijimi i një aplikacioni të llojit “Windows Forms Application”**
 
 Forma e vetme e aplikacionit të klientit do të duket kështu:
 
-<img src="images/1_9.png" width="400" height="300">
+<img src="images/1_9.png">
 
 **Figura 1.9: Aplikacioni i klientit**
 
 Më pas, krijojmë ASP.NET ueb shërbimin d.m.th. një “ASP.NET Web Service Application” si më poshtë:
 
-<img src="images/1_10.png" width="400" height="300">
+<img src="images/1_10.png">
 
 **Figura 1.10: Krijimi i ASP.NET ueb shërbimit**
 
 Në këtë rast e kemi një solucion18 me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
 
-<img src="images/1_11.png" width="400" height="300">
+<img src="images/1_11.png">
 
 **Figura 1.11: Pjesët e solucionit në “Visual Studio”**
 
@@ -272,13 +272,13 @@ Pas invokimit të metodës rezultati do të kthehet nga serveri me SOAP – në 
 
 Tani le të shohim se si do të lidhet aplikacioni i klientit me ueb shërbimin. Së pari ia shtojmë aplikacionit të klientit referencën e ueb shërbimit:
 
-<img src="images/1_15.png" width="400" height="300">
+<img src="images/1_15.png">
 
 **Figura 1.15: Shtimi i referencës së ueb shërbimit**
 
 Dhe më pas e zgjedhim ueb shërbimin:
 
-<img src="images/1_16.png" width="400" height="300">
+<img src="images/1_16.png">
 
 **Figura 1.16: Zgjedhja e ueb shërbimit**
 
@@ -298,7 +298,7 @@ private void btnShuma_Click(object sender, EventArgs e) {
 
 Tani le ta ekzekutojmë aplikacionin e klientit dhe ta shohim rezultatin:
 
-<img src="images/1_17.png" width="400" height="300">
+<img src="images/1_17.png">
 
 **Figura 1.17: Ekzekutimi i aplikacionit të klientit**
 
