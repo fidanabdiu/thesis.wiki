@@ -1,3 +1,16 @@
+UNIVERSITETI I PRISHTINËS
+FAKULTETI I SHKENCAVE MATEMATIKE-NATYRORE
+DREJTIMI I SHKENCËS KOMPJUTERIKE
+
+Fidan B. Abdiu
+
+APLIKACION I SHPËRNDARË NË PLATFORMËN .NET – C#
+(Punim diplome)
+
+Mentori: Artan Dermaku, MSc.
+
+Prishtinë, Mars 2009.
+
 #DISA FALËNDERIME
 Falënderoj familjen time, në veçanti prindërit e mi për përkrahjen e tyre gjatë studimeve të mia. Falënderoj po ashtu të gjithë mësimdhënësit e Departamentit të Matematikës për mundin e tyre të dhënë, në veçanti mentorin tim Artan Dermaku MSc. për këshillat e tij.
 
