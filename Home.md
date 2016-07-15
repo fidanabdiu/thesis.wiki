@@ -6,13 +6,9 @@ FAKULTETI I SHKENCAVE MATEMATIKE-NATYRORE
 
 DREJTIMI I SHKENCËS KOMPJUTERIKE
 
-Fidan B. Abdiu
+Studenti: Fidan B. Abdiu
 
-APLIKACION I SHPËRNDARË NË PLATFORMËN .NET – C#
-
-(Punim diplome)
-
-Mentori: Artan Dermaku, MSc.
+Mentori: Artan Dermaku, Dr.Tech.
 
 Prishtinë, Mars 2009.
 
