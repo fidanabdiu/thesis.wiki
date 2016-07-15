@@ -1,3 +1,5 @@
+<img src="images/page_1.png">
+
 #1. Teoria
 Në këtë kapitull do t’i studiojmë kuptimet bazë në të cilat do të bazohet ky punim, siç janë: përkufizimi i sistemeve të shpërndara, programimi i orientuar kah objektet dhe .NET – C# platforma, ueb shërbimet.
 
