@@ -125,14 +125,20 @@ Shohim në detaje disa prej ueb metodave të ueb shërbimit. Ueb metoda e mëpos
 
 ```csharp
 [WebMethod]
-public PerdoruesiAgjensionit Kycu(string pseudonimi, string fjalekalimi) {
- List < PerdoruesiAgjensionit > lpa = new List < PerdoruesiAgjensionit > ();
- PerdoruesitAgjensionitDB padb = new PerdoruesitAgjensionitDB(lpa);
- padb.Lexo("");
- foreach(PerdoruesiAgjensionit pa in lpa) {
-  if (pa.Pseudonimi == pseudonimi && pa.Fjalekalimi == fjalekalimi) return pa;
- }
- return null;
+public PerdoruesiAgjensionit Kycu(string pseudonimi, string fjalekalimi)
+{
+       List<PerdoruesiAgjensionit> lpa = new List<PerdoruesiAgjensionit>();
+
+       PerdoruesitAgjensionitDB padb = new PerdoruesitAgjensionitDB(lpa);
+       padb.Lexo("");
+
+       foreach (PerdoruesiAgjensionit pa in lpa)
+       {
+            if (pa.Pseudonimi == pseudonimi && pa.Fjalekalimi == fjalekalimi)
+               return pa;
+       }
+
+       return null;
 }
 ```
 **Kodi 2.1: Ueb metoda e kyçjes së përdoruesve të agjensionit**
@@ -141,10 +147,12 @@ Ueb metoda e mëposhtme mundëson regjistrimin e përdoruesve të ri:
 
 ```csharp
 [WebMethod]
-public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit pa) {
- PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
- padb.Shkruaj();
- return pa;
+public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit pa)
+{
+       PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
+       padb.Shkruaj();
+
+       return pa;
 }
 ```
 **Kodi 2.2: Ueb metoda që mundëson regjistrimin e përdoruesit të ri**
@@ -153,10 +161,12 @@ Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
 
 ```csharp
 [WebMethod]
-public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa) {
- PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
- padb.Ndrysho();
- return pa;
+public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa)
+{
+    PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
+    padb.Ndrysho();
+
+    return pa;
 }
 ```
 **Kodi 2.3: Ueb metoda që mundëson ndryshimin e të dhënave të përdoruesve**
@@ -200,19 +210,27 @@ Problemi kryesor deri më tani është se si aplikacioni i klientit do t’i kon
 Përdoruesi me këtë rast i jep të dhënat si në figurën e mësipërme dhe klikon mbi butonin “Ekzekuto” dhe kyçet në sistem. Ajo se çfarë ndodhë me të vërtetë kur përdoruesi klikon mbi butonin “Ekzekuto” për tu kyçur në sistem, më së miri mund të shihet nga kodi i mposhtëm:
 
 ```csharp
-private void btnOK_Click(object sender, EventArgs e) {
- if (txtPseudonimi.Text.Length == 0 || txtFjalekalimi.Text.Length == 0) {
-  Mesazhi("Të gjitha fushat duhet të plotësohen");
- } else {
-  WSSoapClient sc = new WSSoapClient();
-  PerdoruesiAgjensionit pa = sc.Kycu(txtPseudonimi.Text, txtFjalekalimi.Text);
-  if (pa != null) {
-   Veglat.Veglat.PerdoruesiIKycur = pa;
-   DialogResult = DialogResult.OK;
-   return;
-  }
-  Mesazhi("Gabim pseudonimi apo fjalëkalimi");
- }
+private void btnOK_Click(object sender, EventArgs e)
+{
+    if (txtPseudonimi.Text.Length == 0 || txtFjalekalimi.Text.Length == 0)
+    {
+        Mesazhi("Të gjitha fushat duhet të plotësohen");
+    }
+    else
+    {
+        WSSoapClient sc = new WSSoapClient();
+
+        PerdoruesiAgjensionit pa = sc.Kycu(txtPseudonimi.Text, txtFjalekalimi.Text);
+
+        if (pa != null)
+        {
+            Veglat.Veglat.PerdoruesiIKycur = pa;
+            DialogResult = DialogResult.OK;
+            return;
+        }
+
+        Mesazhi("Gabim pseudonimi apo fjalëkalimi");
+    }
 }
 ```
 **Kodi 2.4: Ngjarja me rastin e kyçjes së klientëve në sistem**
