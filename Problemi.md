@@ -26,7 +26,7 @@ Sistemet e shpërndara në rastin tonë do ta kenë arkitekturën si në figurë
 
 Siç mund të shihet nga figura e mësipërme, punëtorët e aeroportit duke qenë në kontakt të drejtpërdrejtë me serverin ku ndodhet baza e të dhënave, bëjnë shtimin e fluturimeve në bazë, ndërsa klientët (agjensionet turistike) nga distanca me anë të internetit lidhen me serverin ku ndodhet baza e të dhënave me ndërmjetësimin e ueb serverit (ku ndodhet ueb shërbimi) dhe i shfrytëzojnë të dhënat (bëjnë rezervimin e fluturimeve).
 
-Teknologjia e përdorur do të jetë platforma .NET. Baza e të dhënave do të zhvillohet në “MS SQL Server 2005”20:
+Teknologjia e përdorur do të jetë platforma .NET. Baza e të dhënave do të zhvillohet në “MS SQL Server 2005”:
 
 <img src="images/2_2.png">
 
