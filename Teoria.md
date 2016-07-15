@@ -3,7 +3,7 @@ Në këtë kapitull do t’i studiojmë kuptimet bazë në të cilat do të bazo
 
 ##1.1. Hyrje në sistemet e shpërndara
 ([1])
-Sistemet kompjuterike janë duke përjetuar një revolucion të madh. Prej vitit 1945 deri në vitet e 80-ta kompjuterët kanë qenë të mëdhenj dhe shumë të shtrenjtë. Këta kompjuterë kanë punuar të pavarur ndërmjet tyre. Duke filluar në vitet e 80-ta teknologjia kompjuterike përjetoi dy avancime të cilat ndërruan situatën e mësipërme. Avancimi i parë ishte prodhimi i mikro-procesorëve të fuqishëm, ku fillimisht kishte makina 8-bitëshe duke pasuar makinat me 16, 32 dhe 64 bitë. Avancimi i dytë ishte shpikja e rrjetave kompjuterike. Rrjetat lokale kompjuterike LAN1 mundësonin që qindra makina brenda një ndërtese të shkëmbenin të dhëna për një kohë shumë të shkurtë, ndërsa rrjetat e gjera WAN2 mundësonin që miliona makina nga i tërë globi të lidheshin dhe të shkëmbenin të dhëna me një shpejtësi prej 64 Kbps3 deri në giga bitë për sekondë. E gjithë kjo rezultoi me shpikjen e konceptit të sistemeve të shpërndara.
+Sistemet kompjuterike janë duke përjetuar një revolucion të madh. Prej vitit 1945 deri në vitet e 80-ta kompjuterët kanë qenë të mëdhenj dhe shumë të shtrenjtë. Këta kompjuterë kanë punuar të pavarur ndërmjet tyre. Duke filluar në vitet e 80-ta teknologjia kompjuterike përjetoi dy avancime të cilat ndërruan situatën e mësipërme. Avancimi i parë ishte prodhimi i mikro-procesorëve të fuqishëm, ku fillimisht kishte makina 8-bitëshe duke pasuar makinat me 16, 32 dhe 64 bitë. Avancimi i dytë ishte shpikja e rrjetave kompjuterike. Rrjetat lokale kompjuterike LAN mundësonin që qindra makina brenda një ndërtese të shkëmbenin të dhëna për një kohë shumë të shkurtë, ndërsa rrjetat e gjera WAN mundësonin që miliona makina nga i tërë globi të lidheshin dhe të shkëmbenin të dhëna me një shpejtësi prej 64 Kbps deri në giga bitë për sekondë. E gjithë kjo rezultoi me shpikjen e konceptit të sistemeve të shpërndara.
 
 Sistemet e shpërndara mund të përkufizohen si një bashkësi e kompjuterëve të pavarur nga njëri-tjetri dhe të cilët i paraqiten përdoruesit si një sistem i vetëm dhe koherent.
 
@@ -19,7 +19,7 @@ Sistemi i shpërndarë duhet ta fshehë faktin se resurset janë të shpërndara
 
 Një sistem i shpërndarë është i hapur nëse ai sistem ofron shërbime të cilat bazohen në rregulla standarde të cilat e përshkruajnë sintaksën dhe semantikën e atyre shërbimeve. Për shembull, në rrjetat kompjuterike disa rregulla standarde e përcaktojnë formatin, përmbajtjen dhe semantikën e mesazheve të pranuara apo të dërguara. Këto rregulla më vonë formalizohen në protokolle. Në sistemet e shpërndara, shërbimet në përgjithësi përshkruhen nga “interfejsat” të shkruara në gjuhët “Interface Definition Language” apo IDL. Përkufizimet e “interfejsave” të shërbimeve të shkruara në IDL përfshijnë vetëm sintaksën e shërbimeve. Me fjalë të tjera, ato përcaktojnë saktësisht emrat e funksioneve me tipet e parametrave, tipet që do të kthehen, e kështu me radhë. Një kuptim me shumë rëndësi në këtë drejtim është “interoperabiliteti”. Me anë të këtij kuptimi mundësohet që dy implementime të sistemeve nga prodhues të ndryshëm të mund të bashkëpunojnë duke u bazuar në shërbimet e njëri-tjetrit të cilat përcaktohen nga standarde të përbashkëta. Siç shihet këtu e kemi fjalën për Ueb Shërbimet për të cilat do të flasim gjerësisht në pikën 1.3. të këtij kapitulli.
 
-Në vazhdim do të flasim për modelin “Client-Server”6. Në modelin “Client-Server” proceset7 ndahen në dy grupe: serveri dhe klienti. Serveri është procesi i cili i realizon kërkesat e klientit. Komunikimi8 ndërmjet serverit në njërën anë dhe klientit në anën tjetër realizohet me anë të mesazheve.
+Në vazhdim do të flasim për modelin “Client-Server”. Në modelin “Client-Server” proceset ndahen në dy grupe: serveri dhe klienti. Serveri është procesi i cili i realizon kërkesat e klientit. Komunikimi8 ndërmjet serverit në njërën anë dhe klientit në anën tjetër realizohet me anë të mesazheve.
 
 Në figurën e mëposhtme mund ta shohim komunikimin ndërmjet serverit dhe klientit:
 
@@ -40,7 +40,7 @@ kërkesa serverëve të tjerë ku ndodhen të dhënat. Për ta shmangur këtë p
 e studiuesve të sistemeve të shpërndara mendojnë se aplikacionet e shpërndara do të
 duhej të ndahen në shtresat e mëposhtme:
 
-* Shtresa e GUI9-së
+* Shtresa e GUI-së
 * Shtresa e përpunimit
 * Shtresa e të dhënave
 
@@ -48,7 +48,7 @@ Kuptimin e secilës prej shtresave do ta analizojmë gjerësisht në kapitullin 
 punimi.
 
 ##1.2. Programimi i orientuar kah objektet dhe platforma .NET – C&#35;
-Programimi i orientuar kah objektet është një paradigmë10 për të cilën mund të flitet shumë. Në këtë punim do t’i shohim vetëm kuptimet themelore. Në vazhdim, për programimin e orientuar kah objektet do ta përdorim shkurtesën OOP e cila është shkurtesë angleze për “Object-Oriented Programming”.
+Programimi i orientuar kah objektet është një paradigmë për të cilën mund të flitet shumë. Në këtë punim do t’i shohim vetëm kuptimet themelore. Në vazhdim, për programimin e orientuar kah objektet do ta përdorim shkurtesën OOP e cila është shkurtesë angleze për “Object-Oriented Programming”.
 
 Kuptimi themelor në OOP është objekti.
 
@@ -70,7 +70,7 @@ Gjatë zhvillimit të softuerit të orientuar kah objektet, së pari identifikoh
 
 Meqë në këtë punim si gjuhë programuese do ta përdorim gjuhën Visual C#, të shohim se si shkruhet një klasë në Visual C# dhe më pas se si të instancohet ajo, me fjalë të tjera se si të modelohet një objekt.
 
-Le të supozojmë se e kemi një objekt me emrin “Personi” i cili i ka atributet e tij siç janë emri, mbiemri dhe “din”13 t’i mbledhë dy numra të plotë. Klasa e mëposhtme e modelon objektin në fjalë:
+Le të supozojmë se e kemi një objekt me emrin “Personi” i cili i ka atributet e tij siç janë emri, mbiemri dhe “din” t’i mbledhë dy numra të plotë. Klasa e mëposhtme e modelon objektin në fjalë:
 
 ```csharp
 public class Personi {
@@ -108,7 +108,7 @@ Console.ReadKey();
 ```
 **Kodi 1.3: Ekspozimi i sjelljes së objektit**
 
-Si rezultat në “Console”14 do të shohim:
+Si rezultat në “Console” do të shohim:
 
 <img src="images/1_3.png">
 
@@ -196,7 +196,7 @@ HTTP është një standard që paraqet protokollin e komunikimit që përdoret p
 SOAP është një standard i bazuar në formatin XML për kodimin e të dhënave në mesazhet e ASP.NET ueb shërbimit. SOAP paraqet një mënyrë të pasur që mundëson “interoperabilitet”.[5]
 
 Në kuptimin më të thjeshtë, ASP.NET ueb shërbimet janë aplikacione që përmbajnë ueb
-metoda 16 të cilat mund të invokohen nga distanca.
+metoda të cilat mund të invokohen nga distanca.
 
 ASP.NET ueb shërbimet funksionojnë si në figurën e mëposhtme:
 
@@ -216,7 +216,7 @@ mbledhje, dhe më pas ky aplikacion lidhet me anë të internetit me ASP.NET ueb
 shërbimin e cila e përmban një ueb metodë e cila kthen shumën e dy numrave të plotë
 kur i jepen për llogaritje.
 
-Hapim “Visual Studio”17-n dhe krijojmë një aplikacion të llojit “Windows Forms Application”, e emërojmë për shembull “Klienti” si më poshtë:
+Hapim “Visual Studio”-n dhe krijojmë një aplikacion të llojit “Windows Forms Application”, e emërojmë për shembull “Klienti” si më poshtë:
 
 <img src="images/1_8.png">
 
@@ -234,7 +234,7 @@ Më pas, krijojmë ASP.NET ueb shërbimin d.m.th. një “ASP.NET Web Service Ap
 
 **Figura 1.10: Krijimi i ASP.NET ueb shërbimit**
 
-Në këtë rast e kemi një solucion18 me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
+Në këtë rast e kemi një solucion me dy aplikacione: d.m.th. aplikacioni i klientit në njërën anë dhe aplikacioni i ueb shërbimit:
 
 <img src="images/1_11.png">
 
@@ -282,7 +282,7 @@ Dhe më pas e zgjedhim ueb shërbimin:
 
 **Figura 1.16: Zgjedhja e ueb shërbimit**
 
-Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”, me këtë rast e kemi krijuar një “Namespace”19 me emrin “ServiceReference1” ku ndodhet klasa me emrin “Service1SoapClient” e cila gjenerohet automatikisht nga “Visual Studio” me anë të së cilës i shfrytëzojmë ueb metodat e ueb shërbimit në fjalë.
+Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”, me këtë rast e kemi krijuar një “Namespace” me emrin “ServiceReference1” ku ndodhet klasa me emrin “Service1SoapClient” e cila gjenerohet automatikisht nga “Visual Studio” me anë të së cilës i shfrytëzojmë ueb metodat e ueb shërbimit në fjalë.
 
 Tani le ta programojmë aplikacionin e klientit. Klikojmë dy herë mbi butonin “Shuma” në formën e aplikacionit të klientit dhe e shkruajmë kodin (e programojmë ngjarjen me rastin e klikimit në butonin “Shuma” në aplikacionin e klientit):
 
