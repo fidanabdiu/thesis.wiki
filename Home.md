@@ -1,4 +1,4 @@
-#APLIKACION I SHPËRNDARË NË PLATFORMËN .NET – C&#35; (Punim diplome)
+#Aplikacion i shpërndarë në platformën .NET – C&#35; (Punim diplome) / A distributed application in the .NET – C&#35; platform (Diploma thesis)
 
 **UNIVERSITETI I PRISHTINËS**
 
