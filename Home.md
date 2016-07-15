@@ -1,4 +1,4 @@
-<img src="images/page_1.png" width="400" height="300">
+<img src="images/page_1.png">
 
 #DISA FALËNDERIME
 Falënderoj familjen time, në veçanti prindërit e mi për përkrahjen e tyre gjatë studimeve të mia. Falënderoj po ashtu të gjithë mësimdhënësit e Departamentit të Matematikës për mundin e tyre të dhënë, në veçanti mentorin tim Artan Dermaku MSc. për këshillat e tij.
