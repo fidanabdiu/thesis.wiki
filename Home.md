@@ -1,14 +1,14 @@
 #Aplikacion i shpërndarë në platformën .NET – C&#35; (Punim diplome) / A distributed application in the .NET – C&#35; platform (Diploma thesis)
 
-**UNIVERSITETI I PRISHTINËS**
+**UNIVERSITETI I PRISHTINËS / UNIVERSITY OF PRISHTINA**
 
-FAKULTETI I SHKENCAVE MATEMATIKE-NATYRORE
+FAKULTETI I SHKENCAVE MATEMATIKE-NATYRORE / FACULTY OF MATHEMATICS AND SCIENCES
 
-DREJTIMI I SHKENCËS KOMPJUTERIKE
+DREJTIMI I SHKENCËS KOMPJUTERIKE / SECTION OF COMPUTER SCIENCE
 
-Studenti: Fidan B. Abdiu
+Studenti / Student: Fidan B. Abdiu
 
-Mentori: Artan Dermaku, Dr.Tech.
+Mentori / Advisor: Artan Dermaku, Dr.Tech.
 
 Prishtinë, Mars 2009.
 
