@@ -152,7 +152,8 @@ public PerdoruesiAgjensionit PerdoruesiAgjensionitShkruaj(PerdoruesiAgjensionit 
 Ueb metoda e mëposhtme mundëson ndryshimin e të dhënave të përdoruesve:
 
 ```csharp
-[WebMethod] public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa) {
+[WebMethod]
+public PerdoruesiAgjensionit PerdoruesiAgjensionitNdrysho(PerdoruesiAgjensionit pa) {
  PerdoruesiAgjensionitDB padb = new PerdoruesiAgjensionitDB(pa);
  padb.Ndrysho();
  return pa;
