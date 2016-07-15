@@ -73,16 +73,21 @@ Meqë në këtë punim si gjuhë programuese do ta përdorim gjuhën Visual C#, 
 Le të supozojmë se e kemi një objekt me emrin “Personi” i cili i ka atributet e tij siç janë emri, mbiemri dhe “din” t’i mbledhë dy numra të plotë. Klasa e mëposhtme e modelon objektin në fjalë:
 
 ```csharp
-public class Personi {
- private string emri;
- private string mbiemri;
- public Personi(string emri, string mbiemri) {
-  this.emri = emri;
-  this.mbiemri = mbiemri;
- }
- public int TregojeShumen(int a, int b) {
-  return (a + b);
- }
+public class Personi
+{
+    private string emri;
+    private string mbiemri;
+
+    public Personi(string emri, string mbiemri)
+    {
+        this.emri = emri;
+        this.mbiemri = mbiemri;
+    }
+
+    public int TregojeShumen(int a, int b)
+    {
+        return (a + b);
+    }
 }
 ```
 **Kodi 1.1: Modelimi i një objekti**
@@ -90,10 +95,12 @@ public class Personi {
 Siç shihet, klasa e mësipërme modelon objektin e personit që ka si atribute emrin dhe mbiemrin dhe sjellja e tij është se “din” ta tregojë shumën e dy numrave të plotë kur i jepen për llogaritje. Në vazhdim do të shohim se si të instancohet klasa e mësipërme, pra se si të krijohet një “vend” në memorie për objektin në fjalë:
 
 ```csharp
-class Program {
- static void Main(string[] args) {
-  Personi objekti = new Personi("Filan", "Fisteku");
- }
+class Program
+{
+    static void Main(string[] args)
+    {
+        Personi objekti = new Personi("Filan", "Fisteku");
+    }
 }
 ```
 **Kodi 1.2: Instancimi i klasës**
@@ -243,12 +250,14 @@ Në këtë rast e kemi një solucion me dy aplikacione: d.m.th. aplikacioni i kl
 Fillojmë së pari ta programojmë ueb shërbimin:
 
 ```csharp
-public class Service1: System.Web.Services.WebService {
- [WebMethod]
- public int Shuma(int a, int b) {
-  return (a + b);
- }
-} 
+public class Service1 : System.Web.Services.WebService
+{
+    [WebMethod]
+    public int Shuma(int a, int b)
+    {
+        return (a + b);
+    }
+}
 ```
 **Kodi 1.4: Ueb metoda që kthen shumën e dy numrave të plotë**
 
@@ -287,11 +296,12 @@ Pra, ueb shërbimin e kemi shtuar si referencë me emrin “ServiceReference1”
 Tani le ta programojmë aplikacionin e klientit. Klikojmë dy herë mbi butonin “Shuma” në formën e aplikacionit të klientit dhe e shkruajmë kodin (e programojmë ngjarjen me rastin e klikimit në butonin “Shuma” në aplikacionin e klientit):
 
 ```csharp
-private void btnShuma_Click(object sender, EventArgs e) {
- Service1SoapClient sc = new Service1SoapClient();
- int a = Convert.ToInt16(txtNumri1.Text);
- int b = Convert.ToInt16(txtNumri2.Text);
- lblShuma.Text += " " + sc.Shuma(a, b);
+private void btnShuma_Click(object sender, EventArgs e)
+{
+    Service1SoapClient sc = new Service1SoapClient();
+    int a = Convert.ToInt16(txtNumri1.Text);
+    int b = Convert.ToInt16(txtNumri2.Text);
+    lblShuma.Text += " " + sc.Shuma(a, b);
 }
 ```
 **Kodi 1.5: Programimi i formës së aplikacionit të klientit**
