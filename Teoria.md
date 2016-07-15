@@ -47,7 +47,7 @@ duhej të ndahen në shtresat e mëposhtme:
 Kuptimin e secilës prej shtresave do ta analizojmë gjerësisht në kapitullin e dytë të këtij
 punimi.
 
-##1.2. Programimi i orientuar kah objektet dhe platforma .NET – C(Sharp)
+##1.2. Programimi i orientuar kah objektet dhe platforma .NET – C&#35;
 Programimi i orientuar kah objektet është një paradigmë10 për të cilën mund të flitet shumë. Në këtë punim do t’i shohim vetëm kuptimet themelore. Në vazhdim, për programimin e orientuar kah objektet do ta përdorim shkurtesën OOP e cila është shkurtesë angleze për “Object-Oriented Programming”.
 
 Kuptimi themelor në OOP është objekti.
