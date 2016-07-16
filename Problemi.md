@@ -78,7 +78,8 @@ Në vijim do ta bëjmë një analizë më të detajuar të sistemit. Në këtë 
 
 Siç mund të shihet baza e të dhënave përbëhet prej këtyre entiteteve:
 
-* Linjat ajrore Tipet e aeroplanëve (Mund të jetë p.sh. Boeing)
+* Linjat ajrore
+* Tipet e aeroplanëve (Mund të jetë p.sh. Boeing)
 * Markat e aeroplanëve (Mund të jetë p.sh. 777)
 * Aeroplanët
 * Shtetet
