@@ -27,22 +27,22 @@ Goal of this thesis is to see the application of the .NET – C# platform in dev
 ### Përmbajtja
 
 1. [Teoria](https://github.com/fidanabdiu/thesis/wiki/teoria)
-  1. Hyrje në sistemet e shpërndara
-  2. Programimi i orientuar kah objektet dhe platforma .NET – C#
-  3. Ueb Shërbimet
+   1. Hyrje në sistemet e shpërndara
+   2. Programimi i orientuar kah objektet dhe platforma .NET – C#
+   3. Ueb Shërbimet
 2. [Problemi](https://github.com/fidanabdiu/thesis/wiki/problemi)
-  1. Përkufizimi i problemit
-  2. Zgjidhja e problemit
+   1. Përkufizimi i problemit
+   2. Zgjidhja e problemit
 3. [Rezultatet](https://github.com/fidanabdiu/thesis/wiki/rezultatet)
-  1. Instalimi i aplikacionit të aeroportit
-  2. Kyçja e përdoruesve të aeroportit në sistem
-  3. Shtimi i një fluturimi
-  4. Instalimi i aplikacionit të agjensioneve turistike
-  5. Kyçja e përdoruesve të agjensioneve në sistem
-  6. Rezervimi i një fluturimi
+   1. Instalimi i aplikacionit të aeroportit
+   2. Kyçja e përdoruesve të aeroportit në sistem
+   3. Shtimi i një fluturimi
+   4. Instalimi i aplikacionit të agjensioneve turistike
+   5. Kyçja e përdoruesve të agjensioneve në sistem
+   6. Rezervimi i një fluturimi
 4. [Përfundimi](https://github.com/fidanabdiu/thesis/wiki/përfundimi)
-  1. Çfarë është arritur ?
-  2. Një përmbledhje e zgjidhjes së problemit
-  3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
-  4. Çfarë mbetet për të ardhmen ?
-  5. Çfarë kam mësuar nga ky punim ?
+   1. Çfarë është arritur ?
+   2. Një përmbledhje e zgjidhjes së problemit
+   3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
+   4. Çfarë mbetet për të ardhmen ?
+   5. Çfarë kam mësuar nga ky punim ?
