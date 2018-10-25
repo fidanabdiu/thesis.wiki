@@ -1,7 +1,6 @@
-# 1. Teoria
 Në këtë kapitull do t’i studiojmë kuptimet bazë në të cilat do të bazohet ky punim, siç janë: përkufizimi i sistemeve të shpërndara, programimi i orientuar kah objektet dhe .NET – C# platforma, ueb shërbimet.
 
-## 1.1. Hyrje në sistemet e shpërndara
+## Hyrje në sistemet e shpërndara
 ([1])
 Sistemet kompjuterike janë duke përjetuar një revolucion të madh. Prej vitit 1945 deri në vitet e 80-ta kompjuterët kanë qenë të mëdhenj dhe shumë të shtrenjtë. Këta kompjuterë kanë punuar të pavarur ndërmjet tyre. Duke filluar në vitet e 80-ta teknologjia kompjuterike përjetoi dy avancime të cilat ndërruan situatën e mësipërme. Avancimi i parë ishte prodhimi i mikro-procesorëve të fuqishëm, ku fillimisht kishte makina 8-bitëshe duke pasuar makinat me 16, 32 dhe 64 bitë. Avancimi i dytë ishte shpikja e rrjetave kompjuterike. Rrjetat lokale kompjuterike LAN mundësonin që qindra makina brenda një ndërtese të shkëmbenin të dhëna për një kohë shumë të shkurtë, ndërsa rrjetat e gjera WAN mundësonin që miliona makina nga i tërë globi të lidheshin dhe të shkëmbenin të dhëna me një shpejtësi prej 64 Kbps deri në giga bitë për sekondë. E gjithë kjo rezultoi me shpikjen e konceptit të sistemeve të shpërndara.
 
@@ -47,7 +46,7 @@ duhej të ndahen në shtresat e mëposhtme:
 Kuptimin e secilës prej shtresave do ta analizojmë gjerësisht në kapitullin e dytë të këtij
 punimi.
 
-## 1.2. Programimi i orientuar kah objektet dhe platforma .NET – C&#35;
+## Programimi i orientuar kah objektet dhe platforma .NET – C&#35;
 Programimi i orientuar kah objektet është një paradigmë për të cilën mund të flitet shumë. Në këtë punim do t’i shohim vetëm kuptimet themelore. Në vazhdim, për programimin e orientuar kah objektet do ta përdorim shkurtesën OOP e cila është shkurtesë angleze për “Object-Oriented Programming”.
 
 Kuptimi themelor në OOP është objekti.
@@ -183,7 +182,7 @@ CTS. Secili prej tipeve të mësipërme i përmban nën-tipet e tij si më posht
 
 Në kapitullin e dytë do të shohim gjerësisht se si të përdoren disa prej tipeve të gatshme të .NET-it dhe se si të modelojmë tipe të tonat të cilat na duhen gjatë zhvillimit të softuerit.
 
-## 1.3. Ueb Shërbimet
+## Ueb Shërbimet
 Ekzistojnë shumë përkufizime mbi ueb shërbimet. Si do që të jetë, ueb shërbimet mund të përkufizohen si aplikacione të cilat mundësojnë komunikimin ndërmjet aplikacioneve. Ueb shërbimet mundësojnë bashkëpunimin e dy implementimeve të sistemeve nga prodhues të ndryshëm duke u bazuar në standarde të përbashkëta. Në platformën .NET, ueb shërbimet quhen “ASP.NET Web Services”.
 
 ASP.NET ueb shërbimet bazohen në disa standarde të hapura. Disa prej tyre janë[5]: 
