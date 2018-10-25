@@ -1,16 +1,4 @@
-## Aplikacion i shpërndarë në platformën .NET – C&#35; (Punim diplome) / A distributed application in the .NET – C&#35; platform (Diploma thesis)
-
-## UNIVERSITETI I PRISHTINËS / UNIVERSITY OF PRISHTINA
-
-## FAKULTETI I SHKENCAVE MATEMATIKE-NATYRORE / FACULTY OF MATHEMATICS AND SCIENCES
-
-## DREJTIMI I SHKENCËS KOMPJUTERIKE / SECTION OF COMPUTER SCIENCE
-
-### Studenti / Student: Fidan B. Abdiu
-
-### Mentori / Advisor: Artan Dermaku, Dr.Tech.
-
-### Prishtinë, Mars 2009.
+# Aplikacion i shpërndarë në platformën .NET – C&#35; (Punim diplome) / A distributed application in the .NET – C&#35; platform (Diploma thesis)
 
 ### DISA FALËNDERIME
 Falënderoj familjen time, në veçanti prindërit e mi për përkrahjen e tyre gjatë studimeve të mia. Falënderoj po ashtu të gjithë mësimdhënësit e Departamentit të Matematikës për mundin e tyre të dhënë, në veçanti mentorin tim Artan Dermaku MSc. për këshillat e tij.
