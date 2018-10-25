@@ -1,7 +1,7 @@
-#3. Rezultatet
+# 3. Rezultatet
 Në këtë kapitull do ta bëjmë një demonstrim të aplikacionit, duke marrë si shembuj shtimin e një fluturimi në bazën e të dhënave si dhe rezervimin e një fluturimi nga ana e agjensionit turistik.
 
-##3.1. Instalimi i aplikacionit të aeroportit
+## 3.1. Instalimi i aplikacionit të aeroportit
 Hapim fajllin instalues të aeroportit dhe do të paraqitet dritarja dialoguese si në figurën e mëposhtme:
 
 <img src="images/3_1.png">
@@ -34,7 +34,7 @@ Në fund të instalimit do të paraqitet dritarja e cila na informon se instalim
 
 Ku klikojmë mbi butonin “Close” dhe me këtë përfundon procesi i instalimit të aplikacionit të aeroportit.
 
-##3.2. Kyçja e përdoruesve të aeroportit në sistem
+## 3.2. Kyçja e përdoruesve të aeroportit në sistem
 Pas instalimit të aplikacionit, klikojmë dy herë mbi ikonën e aplikacionit në “Desktop” si më poshtë:
 
 <img src="images/3_6.png">
@@ -66,7 +66,7 @@ Siç shihet dritarja kryesore përbëhet prej dhjetë butonave si në vijim:
 * “Rezervimet” (Menaxhimi i rezervimeve)
 * “Udhëtarët” (Menaxhimi i udhëtarëve)
 
-##3.3. Shtimi i një fluturimi
+## 3.3. Shtimi i një fluturimi
 Pas kyçjes në sistem dhe paraqitjes së dritares kryesore të programit, klikojmë mbi butonin “Fluturimet” dhe do të paraqitet dritarja ku menaxhohen fluturimet:
 
 <img src="images/3_9.png">
@@ -81,7 +81,7 @@ Klikojmë mbi butonin e shtimit të fluturimeve dhe do të paraqitet dritarja:
 
 Japim të dhënat si në figurën e mësipërme dhe klikojmë mbi butonin “Ekzekuto”. Në këtë mënyrë kemi shtuar një fluturim në bazën e të dhënave të aeroportit. Në vazhdim do të shohim se si përdoruesit e agjensioneve turistike bëjnë rezervimin e fluturimeve.
 
-##3.4. Instalimi i aplikacionit të agjensioneve turistike
+## 3.4. Instalimi i aplikacionit të agjensioneve turistike
 Hapim fajllin instalues të agjensionit dhe do të paraqitet dritarja dialoguese si në figurën e mëposhtme:
 
 <img src="images/3_11.png">
@@ -114,7 +114,7 @@ Në fund të instalimit do të paraqitet dritarja e cila na informon se instalim
 
 Ku klikojmë mbi butonin “Close” dhe me këtë përfundon procesi i instalimit të aplikacionit të agjensioneve turistike.
 
-##3.5. Kyçja e përdoruesve të agjensioneve në sistem
+## 3.5. Kyçja e përdoruesve të agjensioneve në sistem
 Pas instalimit të aplikacionit, klikojmë dy herë mbi ikonën e aplikacionit në “Desktop” si më poshtë:
 
 <img src="images/3_16.png">
@@ -143,7 +143,7 @@ Siç shihet dritarja kryesore përbëhet prej shtatë butonave si në vijim:
 * “Rezervimet” (Menaxhimi i rezervimeve)
 * “Udhëtarët” (Menaxhimi i udhëtarëve)
 
-##3.6. Rezervimi i një fluturimi
+## 3.6. Rezervimi i një fluturimi
 Pas kyçjes në sistem dhe paraqitjes së dritares kryesore të programit, klikojmë mbi butonin “Fluturimet” dhe do të paraqitet dritarja e fluturimeve, ku zgjedhim fluturimin dhe me klikim të djathtë zgjedhim opsionin “Rezervo” si më poshtë:
 
 <img src="images/3_19.png">
