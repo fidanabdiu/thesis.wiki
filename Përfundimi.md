@@ -1,12 +1,11 @@
-# 4. Përfundimi
 Në këtë kapitull do të shohim se çfarë është arritur, do ta shohim një përmbledhje të zgjidhjes së problemit, pse është zgjedhur lloji i aplikacionit Windows e jo Ueb, si dhe çfarë mbetet të punohet në të ardhmen.
 
-## 4.1. Çfarë është arritur ?
+## Çfarë është arritur ?
 Kemi arritur ta zhvillojmë një aplikacion i cili do të mund të përdorej si model që në të ardhmen duke u bazuar në të do të mund të zhvillohej një sistem më i gjerë dhe më efektiv i cili do t’ua plotësonte kërkesat një numri të madh të agjensioneve turistike për rezervimin e biletave të aeroplanit.
 
 Në këtë punim kemi parë se si ta zbatojmë platformën .NET – C# në zhvillimin e aplikacioneve të shpërndara me anë të ueb shërbimeve. Kemi parë po ashtu edhe zbatimin e teknikave të programimit të orientuar kah objektet në zhvillimin e aplikacioneve në përgjithësi.
 
-## 4.2. Një përmbledhje e zgjidhjes së problemit
+## Një përmbledhje e zgjidhjes së problemit
 Siç kemi thënë në kapitullin e parë – pika 1.1., në mënyrë që të kemi një ndarje të qartë ndërmjet klientit dhe serverit, aplikacionet e shpërndara do të duhej të ndaheshin në këto shtresa:
 
 * Shtresa e GUI-së
@@ -53,7 +52,7 @@ bëhej është zbatimi i algoritmit të mëposhtëm:
 * Modelohen objektet në shtresën e të dhënave për entitetin në fjalë
 * Shkruhen ueb metodat në ueb shërbim për manipulim me entitetin në fjalë
 
-## 4.3. Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
+## Pse është zgjedhur lloji i aplikacionit Windows e jo Ueb ?
 Në këtë punim kemi mundur t’i shohim shumë kuptime të rëndësishme siç janë:
 
 * Analizë e modelit “Client-Server” në praktikë
@@ -65,10 +64,10 @@ Në këtë punim kemi mundur t’i shohim shumë kuptime të rëndësishme siç 
 
 Normalisht që do të mund të zhvillohej një ueb aplikacion me tri faqe ku përdoruesit e agjensioneve do të mund të kyçeshin dhe të rezervonin fluturime, dhe në faqen e tretë ku punëtorët e aeroportit do të mund të shtonin fluturime në bazën e të dhënave. Në këtë rast nuk do të mundnim t’i shohim shumicën e kuptimeve të mësipërme. Për më tepër, ky punim na ndihmon t’i kuptojmë më mirë parimet e funksionimit të ueb aplikacioneve.
 
-## 4.4. Çfarë mbetet për të ardhmen ?
+## Çfarë mbetet për të ardhmen ?
 Nëse do të duhej në të ardhmen të zhvillohej një aplikacion i tillë, fillimisht do të merreshin të gjitha kërkesat nga klienti në mënyrë që aplikacioni t’ia plotësojë të gjitha nevojat klientit. Më pas, rolet dhe privilegjet do t’i liheshin në përgjegjësi sistemit për menaxhim të shënimeve “MS SQL Server”. Një gjë shumë me rëndësi është edhe siguria e të dhënave gjatë transmetimit nëpërmjet rrjetës, me këtë rast të dhënat do të mund të enkriptoheshin me ndonjë prej algoritmeve për enkriptim apo të përdorej protokolli i sigurt HTTPS. Pastaj, do të studiohej edhe konkurrenca e proceseve, përkatësisht çka nëse dy agjensione turistike tentojnë që në të njëjtën kohë ta bëjnë rezervimin e njëjtë.
 
-## 4.5. Çfarë kam mësuar nga ky punim ?
+## Çfarë kam mësuar nga ky punim ?
 Nga ky punim kam mësuar shumë gjëra. Gjëja më kryesore që e kam mësuar ka qenë të menduarit në mënyrë të pavarur. Meqë më është dashur ta zhvilloj një aplikacion të tërë vetëm, duke filluar që nga faza e analizës e deri tek faza e testimit, kjo më ka shtyrë të mendoj më shumë për aspektet e përgjithshme (e më pak për aspektet e implementimit) të sistemit siç janë: A do të jetë sistemi i aplikueshëm në jetën e përditshme, a do të mund t’ua lehtësojë njerëzve punën ? A do të jetë funksional ? A do të jetë i sigurt ?
 
 Normalisht, pyetjet e mësipërme do të mbesin sfidë për të ardhmen.
